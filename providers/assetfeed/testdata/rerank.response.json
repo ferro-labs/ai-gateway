@@ -1,0 +1,7 @@
+{
+  "results": [
+    { "index": 3, "relevance_score": 0.99 },
+    { "index": 4, "relevance_score": 0.78 },
+    { "index": 0, "relevance_score": 0.32 }
+  ]
+}

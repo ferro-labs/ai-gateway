@@ -6,6 +6,7 @@ import (
 
 	ai21pkg "github.com/ferro-labs/ai-gateway/providers/ai21"
 	anthropicpkg "github.com/ferro-labs/ai-gateway/providers/anthropic"
+	assetfeedpkg "github.com/ferro-labs/ai-gateway/providers/assetfeed"
 	azurefoundrypkg "github.com/ferro-labs/ai-gateway/providers/azure_foundry"
 	azureopenaipkg "github.com/ferro-labs/ai-gateway/providers/azure_openai"
 	bedrockpkg "github.com/ferro-labs/ai-gateway/providers/bedrock"
@@ -132,6 +133,17 @@ func providerNameStabilityCoreCases() []providerNameStabilityCase {
 				p, err := cloudflarepkg.New(testAPIKey, "acct-123", "")
 				if err != nil {
 					t.Fatalf("NewCloudflare: %v", err)
+				}
+				return p
+			},
+		},
+		{
+			wantName: NameAssetFeed,
+			build: func(t *testing.T) Provider {
+				t.Helper()
+				p, err := assetfeedpkg.New(testAPIKey, "")
+				if err != nil {
+					t.Fatalf("NewAssetFeed: %v", err)
 				}
 				return p
 			},

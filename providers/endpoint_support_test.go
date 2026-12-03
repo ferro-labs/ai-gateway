@@ -17,6 +17,7 @@ import (
 
 	ai21pkg "github.com/ferro-labs/ai-gateway/providers/ai21"
 	anthropicpkg "github.com/ferro-labs/ai-gateway/providers/anthropic"
+	assetfeedpkg "github.com/ferro-labs/ai-gateway/providers/assetfeed"
 	azurefoundrypkg "github.com/ferro-labs/ai-gateway/providers/azure_foundry"
 	azureopenaipkg "github.com/ferro-labs/ai-gateway/providers/azure_openai"
 	bedrockpkg "github.com/ferro-labs/ai-gateway/providers/bedrock"
@@ -69,6 +70,7 @@ type endpointSupport struct {
 var expectedSupport = map[string]endpointSupport{
 	NameAI21:         {stream: true, proxiable: true},
 	NameAnthropic:    {stream: true, discovery: true, proxiable: true, nonWire: true},
+	NameAssetFeed:    {embed: true, rerank: true},
 	NameAzureFoundry: {stream: true, embed: true, proxiable: true, nonWire: true},
 	NameAzureOpenAI:  {stream: true, embed: true, image: true, proxiable: true, nonWire: true, transcription: true, speech: true, batch: true},
 	NameBedrock:      {stream: true, embed: true, image: true, proxiable: true, nonWire: true, rerank: true},
@@ -105,6 +107,7 @@ var expectedSupport = map[string]endpointSupport{
 var providerTypes = map[string]core.Provider{
 	NameAI21:         (*ai21pkg.Provider)(nil),
 	NameAnthropic:    (*anthropicpkg.Provider)(nil),
+	NameAssetFeed:    (*assetfeedpkg.Provider)(nil),
 	NameAzureFoundry: (*azurefoundrypkg.Provider)(nil),
 	NameAzureOpenAI:  (*azureopenaipkg.Provider)(nil),
 	NameBedrock:      (*bedrockpkg.Provider)(nil),

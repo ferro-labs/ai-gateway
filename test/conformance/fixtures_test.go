@@ -131,6 +131,7 @@ func fixtures() map[string]fixture {
 // Reserved for transports that genuinely cannot be pointed at an httptest stub.
 func uncoveredProviders() map[string]string {
 	return map[string]string{
+		providers.NameAssetFeed: "embeddings and rerank only; the upstream has no chat endpoint, so Complete answers 501",
 		providers.NameBedrock: "AWS SDK transport (SigV4-signed, endpoint resolved by the SDK); " +
 			"its ProviderEntry exposes no base-URL key, so it cannot be pointed at an httptest stub",
 		providers.NameVertexAI: "requires GCP OAuth (service account / ADC) and a project+region; " +
@@ -277,6 +278,7 @@ func streamFixtures() map[string]streamFixture {
 // fails on any provider in neither map.
 func uncoveredStreamProviders() map[string]string {
 	return map[string]string{
+		providers.NameAssetFeed: "embeddings and rerank only; the upstream has no chat endpoint, so there is no stream",
 		providers.NameBedrock: "AWS SDK transport (SigV4-signed, endpoint resolved by the SDK); " +
 			"its ProviderEntry exposes no base-URL key, so it cannot be pointed at an httptest stub",
 		providers.NameVertexAI: "requires GCP OAuth (service account / ADC) and a project+region; " +
