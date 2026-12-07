@@ -27,19 +27,19 @@ func TestEdenAIProvider_SupportedModels(t *testing.T) {
 	}
 	found := false
 	for _, m := range models {
-		if m == "anthropic/claude-sonnet-4-5" {
+		if m == "claude-sonnet-4.5" {
 			found = true
 		}
 	}
 	if !found {
-		t.Error("anthropic/claude-sonnet-4-5 not found")
+		t.Error("claude-sonnet-4.5 not found")
 	}
 }
 
 func TestEdenAIProvider_SupportsModel(t *testing.T) {
 	p, _ := New("test-key", "")
-	if !p.SupportsModel("anthropic/claude-sonnet-4-5") {
-		t.Error("expected anthropic/claude-sonnet-4-5 to be supported")
+	if !p.SupportsModel("claude-sonnet-4.5") {
+		t.Error("expected claude-sonnet-4.5 to be supported")
 	}
 	if !p.SupportsModel("custom/model") {
 		t.Error("passthrough: expected all models to return true")

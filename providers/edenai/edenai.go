@@ -1,9 +1,9 @@
 // Package edenai provides a client for the Eden AI API.
 //
-// Eden AI (https://www.edenai.co) is an EU-hosted, OpenAI-compatible gateway
-// that exposes 100+ models from many providers through a single endpoint and
-// API key. Models use the "provider/model" naming scheme (e.g.
-// "anthropic/claude-sonnet-4-5"); the full id is forwarded upstream unchanged.
+// Eden AI (https://www.edenai.co) is an OpenAI-compatible gateway that reaches
+// models from many vendors through a single endpoint and API key. A model name
+// is the "id" that GET /v3/models returns, forwarded upstream unchanged. A
+// second base URL, https://api.eu.edenai.run/v3, keeps inference inside the EU.
 package edenai
 
 import (
@@ -69,15 +69,17 @@ func (p *Provider) AuthHeaders() map[string]string {
 }
 
 // SupportedModels returns a static list of representative Eden AI models.
-// Eden AI serves 100+ models; the live list is available via DiscoverModels.
+// The catalogue is far larger and changes often, so the live list is what
+// DiscoverModels returns; these are here to give the gateway something to show
+// before a key is configured.
 func (p *Provider) SupportedModels() []string {
 	return []string{
-		"anthropic/claude-sonnet-4-5",
-		"anthropic/claude-haiku-4-5",
-		"openai/gpt-5.1",
-		"mistral/codestral-latest",
-		"deepseek/deepseek-v4-pro",
-		"xai/grok-4",
+		"claude-sonnet-4.5",
+		"claude-haiku-4.5",
+		"gpt-5.1",
+		"codestral-latest",
+		"deepseek-v4-pro",
+		"grok-4",
 	}
 }
 
