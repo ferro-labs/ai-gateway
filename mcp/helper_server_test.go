@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"os"
 	"testing"
+	"time"
 
 	mcpgo "github.com/mark3labs/mcp-go/mcp"
 )
@@ -30,6 +31,11 @@ const (
 	// initialize with it whatever the client asked for. The library accepts
 	// either answer and switches the session to the core without ping.
 	helperModeStatelessReply = "stateless-reply"
+	// helperModeStderrOnExit writes to stderr after stdin closes, the way a
+	// server logs its own shutdown. The pause puts the write after the gateway
+	// has started teardown, which is where a closed stderr would kill the
+	// server with SIGPIPE.
+	helperModeStderrOnExit = "stderr-on-exit"
 )
 
 // Tools the helper advertises. Two of them exist to drive the server's own
@@ -88,6 +94,10 @@ func runHelperMCPServer(mode string) {
 			} `json:"params"`
 		}
 		if err := dec.Decode(&req); err != nil {
+			if mode == helperModeStderrOnExit {
+				time.Sleep(100 * time.Millisecond)
+				_, _ = os.Stderr.WriteString("helper: shutting down\n")
+			}
 			os.Exit(0)
 		}
 		if req.ID == nil {

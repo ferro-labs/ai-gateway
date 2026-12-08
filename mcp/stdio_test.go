@@ -413,3 +413,19 @@ func TestStdioInitializeRefusesStatelessRevision(t *testing.T) {
 		t.Errorf("error %q does not name the revision the server negotiated", err)
 	}
 }
+
+// TestStdioCloseLetsServerLogItsShutdown covers a server that writes to stderr
+// while shutting down. The transport's Close used to close the gateway's end of
+// the stderr pipe before the server had exited, so that write killed the server
+// with SIGPIPE and Close reported "signal: broken pipe" for a clean shutdown.
+func TestStdioCloseLetsServerLogItsShutdown(t *testing.T) {
+	cfg := helperServerConfig(t, "shutdown-logger", helperModeStderrOnExit)
+	client := newStdioClient(cfg.Name, cfg.Command, cfg.Args, cfg.Env)
+	if _, err := client.Initialize(t.Context()); err != nil {
+		t.Fatalf("Initialize: %v", err)
+	}
+
+	if err := client.Close(); err != nil {
+		t.Fatalf("Close = %v; a server that logs its shutdown to stderr must be able to exit cleanly", err)
+	}
+}

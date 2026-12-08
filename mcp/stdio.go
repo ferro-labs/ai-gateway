@@ -163,7 +163,13 @@ func newStdioClient(name, command string, args []string, envOverrides map[string
 	}
 
 	bounded := &boundedLineReader{r: stdout, server: name, limit: maxStdioMessageBytes}
-	tr := transport.NewIO(bounded, stdin, stderr)
+	// The transport closes the stderr it was given as the first step of its
+	// Close, before the child has exited. A server that writes to stderr while
+	// shutting down — logging its own exit is common — then writes to a pipe
+	// with no reader and dies of SIGPIPE, and Close reports a clean shutdown as
+	// "signal: broken pipe". The pipe is the gateway's: the drain below reads it
+	// to EOF, and cmd.Wait closes it once the child has gone.
+	tr := transport.NewIO(bounded, stdin, io.NopCloser(stderr))
 	// Start cannot spawn anything here: a NewIO transport carries no command, and
 	// the transport returns early from spawning on that. All it does is launch
 	// the reader goroutine. Checked anyway rather than discarded — a future
