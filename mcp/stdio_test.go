@@ -421,11 +421,25 @@ func TestStdioInitializeRefusesStatelessRevision(t *testing.T) {
 func TestStdioCloseLetsServerLogItsShutdown(t *testing.T) {
 	cfg := helperServerConfig(t, "shutdown-logger", helperModeStderrOnExit)
 	client := newStdioClient(cfg.Name, cfg.Command, cfg.Args, cfg.Env)
-	if _, err := client.Initialize(t.Context()); err != nil {
+	// Reaps the helper if the test stops early. Close runs once and caches its
+	// result, so the error is asserted below, not here.
+	t.Cleanup(func() { _ = client.Close() })
+	sc, ok := client.(*stdioClient)
+	if !ok {
+		t.Fatalf("newStdioClient returned %T, want *stdioClient", client)
+	}
+	if _, err := sc.Initialize(t.Context()); err != nil {
 		t.Fatalf("Initialize: %v", err)
 	}
 
-	if err := client.Close(); err != nil {
+	if err := sc.Close(); err != nil {
 		t.Fatalf("Close = %v; a server that logs its shutdown to stderr must be able to exit cleanly", err)
+	}
+	// Close hides an exit status the gateway's own signal caused, so a nil
+	// error alone would also pass for a helper killed after the grace period.
+	// The process must have exited by itself, with status 0.
+	ps := sc.cmd.ProcessState
+	if ps == nil || !ps.Exited() || ps.ExitCode() != 0 {
+		t.Fatalf("helper process state = %v; want a clean exit with status 0", ps)
 	}
 }
