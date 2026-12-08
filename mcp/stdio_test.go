@@ -398,7 +398,11 @@ func TestStdioInitializeNegotiatesGatewayRevision(t *testing.T) {
 func TestStdioInitializeRefusesStatelessRevision(t *testing.T) {
 	cfg := helperServerConfig(t, "stateless", helperModeStatelessReply)
 	client := newStdioClient(cfg.Name, cfg.Command, cfg.Args, cfg.Env)
-	t.Cleanup(func() { _ = client.Close() })
+	t.Cleanup(func() {
+		if err := client.Close(); err != nil {
+			t.Errorf("Close after the refused handshake: %v", err)
+		}
+	})
 
 	_, err := client.Initialize(t.Context())
 	if err == nil {
