@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"os"
 	"testing"
+	"time"
 
 	mcpgo "github.com/mark3labs/mcp-go/mcp"
 )
@@ -30,6 +31,12 @@ const (
 	// initialize with it whatever the client asked for. The library accepts
 	// either answer and switches the session to the core without ping.
 	helperModeStatelessReply = "stateless-reply"
+	// helperModeStderrOnExit keeps writing to stderr for a while after stdin
+	// closes, the way a server logs its own shutdown. Each write probes whether
+	// the gateway still reads stderr: if teardown closes it, the first write
+	// after that raises SIGPIPE and the helper dies of it, whenever the close
+	// lands inside the window.
+	helperModeStderrOnExit = "stderr-on-exit"
 )
 
 // Tools the helper advertises. Two of them exist to drive the server's own
@@ -88,6 +95,9 @@ func runHelperMCPServer(mode string) {
 			} `json:"params"`
 		}
 		if err := dec.Decode(&req); err != nil {
+			if mode == helperModeStderrOnExit {
+				logShutdown()
+			}
 			os.Exit(0)
 		}
 		if req.ID == nil {
@@ -110,6 +120,26 @@ func runHelperMCPServer(mode string) {
 		if req.Method == "tools/call" && req.Params.Name == helperToolCloseStderr {
 			_ = os.Stderr.Close()
 		}
+	}
+}
+
+// helperShutdownWrites and helperShutdownInterval size the stderr-on-exit
+// window: half a second, well inside the gateway's two-second grace period, so
+// the helper exits on its own rather than to a signal.
+const (
+	helperShutdownWrites   = 50
+	helperShutdownInterval = 10 * time.Millisecond
+)
+
+// logShutdown writes shutdown lines to stderr across the window. A write that
+// fails without killing the process — SIGPIPE ignored — exits non-zero, so the
+// test sees the failure rather than a clean exit.
+func logShutdown() {
+	for range helperShutdownWrites {
+		if _, err := os.Stderr.WriteString("helper: shutting down\n"); err != nil {
+			os.Exit(3)
+		}
+		time.Sleep(helperShutdownInterval)
 	}
 }
 

@@ -5,7 +5,42 @@ All notable changes to Ferro Labs AI Gateway are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.6.2] — 2026-12-08
+## [1.6.3] — 2026-12-08
+
+The first published release with the v1.6.2 security fixes. v1.6.2 was tagged
+but never released: its release build failed on a test that exposed the stdio
+shutdown bug fixed below. v1.6.3 contains every change listed under 1.6.2.
+No API, configuration, or dashboard sign-in changes; Go 1.26.11 or later, as
+before.
+
+### Security (first released here; details under 1.6.2)
+
+- `github.com/mark3labs/mcp-go` v1.8.0: GO-2026-6911.
+- Dashboard `react-router` 8.5.3: GHSA-x8j4-g9rr-8j87, GHSA-7m2v-44vx-v55w,
+  GHSA-8wpx-2pj4-ggvx, GHSA-2rq8-3rm6-2w8f, GHSA-qhgm-jj2j-75wj,
+  GHSA-mjj8-rxh9-q8f5.
+- Dashboard development dependencies: `minimatch` 11.0.10
+  (GHSA-cf2h-pxjq-68xw), `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m,
+  GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f), `ws` 8.23.1
+  (GHSA-37g9-w4hg-h9qr).
+- The gateway pins the MCP protocol revision it requests (2025-11-25) and
+  refuses a stdio server that negotiates the stateless 2026-07-28 revision, so
+  dead-server detection keeps working on mcp-go v1.
+
+### Fixed
+
+- A stdio MCP server that writes to stderr while shutting down, such as one
+  logging its own exit, now exits cleanly when the gateway stops it or reloads
+  its configuration. The gateway's end of the server's stderr pipe was closed
+  before the server had exited, so that write killed the server with SIGPIPE
+  and the gateway logged a failed close. Also present in v1.6.1; not
+  introduced by v1.6.2.
+
+## [1.6.2] — 2026-12-08 [not released]
+
+Tagged but not published: the release build failed, and v1.6.3 ships these
+changes. Go modules can resolve `v1.6.2`; no binaries, images or packages
+exist for it.
 
 Security fixes for v1.6.2. No API, configuration, or dashboard sign-in changes.
 Building the gateway, or a module that imports it, still needs Go 1.26.11 or
