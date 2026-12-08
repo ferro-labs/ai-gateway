@@ -19,12 +19,14 @@ or stdio MCP servers; the MCP behaviour changes below affect only stdio servers.
   origin. The fix exists only on the v1 line. The gateway did not call the
   affected transport, and the advisory no longer appears in its dependency
   graph.
-- Dashboard `react-router` 8.3.0 → 8.5.3 fixes six advisories. Three reach the
-  embedded dashboard: ReDoS in route matching (GHSA-x8j4-g9rr-8j87), an open
-  redirect through `redirect()` (GHSA-7m2v-44vx-v55w) and a cross-scheme CSRF
-  Origin bypass (GHSA-8wpx-2pj4-ggvx). Three affect only server rendering,
-  which the dashboard does not use (GHSA-2rq8-3rm6-2w8f, GHSA-qhgm-jj2j-75wj,
-  GHSA-mjj8-rxh9-q8f5).
+- Dashboard `react-router` 8.3.0 → 8.5.3 fixes six advisories. ReDoS in route
+  matching (GHSA-x8j4-g9rr-8j87) reaches the embedded dashboard. The other five
+  need APIs or modes the dashboard does not use: the `redirect()` open
+  redirect (GHSA-7m2v-44vx-v55w) and the cross-scheme CSRF Origin bypass
+  (GHSA-8wpx-2pj4-ggvx) need data-router, framework or RSC modes, and three
+  affect only server rendering (GHSA-2rq8-3rm6-2w8f, GHSA-qhgm-jj2j-75wj,
+  GHSA-mjj8-rxh9-q8f5). The dashboard uses only `BrowserRouter` declarative
+  routing.
 - Dashboard development dependencies: the `minimatch` override added in
   v1.6.1 resolved to 11.0.1, which is itself affected by GHSA-cf2h-pxjq-68xw;
   it now resolves to 11.0.10. `cross-spawn` 7.1.2 (Windows command and
