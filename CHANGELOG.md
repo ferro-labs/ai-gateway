@@ -7,8 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.6.2] — 2026-12-08
 
-Security fixes for v1.6.2. No API, configuration, or dashboard sign-in changes,
-and no change to the MCP protocol revision the gateway speaks.
+Security fixes for v1.6.2. No API, configuration, or dashboard sign-in changes.
+Building the gateway, or a module that imports it, still needs Go 1.26.11 or
+later. Upgrading is recommended for everyone running the embedded dashboard
+or stdio MCP servers; the MCP behaviour changes below affect only stdio servers.
 
 ### Security
 
@@ -38,8 +40,7 @@ and no change to the MCP protocol revision the gateway speaks.
   protocol, in which `ping` no longer reaches the server. On that protocol a
   crashed stdio MCP server would have stayed advertised, because the gateway
   pings a server to confirm it has died before withdrawing its tools. The
-  stdio and HTTP transports share the pinned revision, and a test fails if it
-  is changed to a stateless one.
+  stdio and HTTP transports request the same revision.
 - A stdio MCP server that answers the handshake with the stateless 2026-07-28
   revision now fails initialization with an error naming the revision. Under
   v1.6.1 such a server failed with an unrecognised-version error. The new
