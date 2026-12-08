@@ -5,6 +5,59 @@ All notable changes to Ferro Labs AI Gateway are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.2] — 2026-12-08
+
+Security fixes for v1.6.2. No API, configuration, or dashboard sign-in changes,
+and no change to the MCP protocol revision the gateway speaks.
+
+### Security
+
+- `github.com/mark3labs/mcp-go` v0.57.0 → v1.8.0 fixes GO-2026-6911: SSRF
+  and credential leak through unvalidated redirects and the SSE endpoint
+  origin. The fix exists only on the v1 line. The gateway did not call the
+  affected transport, and the advisory no longer appears in its dependency
+  graph.
+- Dashboard `react-router` 8.3.0 → 8.5.3 fixes six advisories. Three reach the
+  embedded dashboard: ReDoS in route matching (GHSA-x8j4-g9rr-8j87), an open
+  redirect through `redirect()` (GHSA-7m2v-44vx-v55w) and a cross-scheme CSRF
+  Origin bypass (GHSA-8wpx-2pj4-ggvx). Three affect only server rendering,
+  which the dashboard does not use (GHSA-2rq8-3rm6-2w8f, GHSA-qhgm-jj2j-75wj,
+  GHSA-mjj8-rxh9-q8f5).
+- Dashboard development dependencies: the `minimatch` override added in
+  v1.6.1 resolved to 11.0.1, which is itself affected by GHSA-cf2h-pxjq-68xw;
+  it now resolves to 11.0.10. `cross-spawn` 7.1.2 (Windows command and
+  argument injection, GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
+  GHSA-w3gc-668g-rf8f) and `ws` 8.23.1 (GHSA-37g9-w4hg-h9qr) are updated in
+  the lockfile.
+
+### Changed
+
+- The gateway now sets the MCP protocol revision it requests (2025-11-25, the
+  revision v1.6.1 already requested) instead of using the MCP library's
+  latest. mcp-go v1 changed its latest revision to the stateless 2026-07-28
+  protocol, in which `ping` no longer reaches the server. On that protocol a
+  crashed stdio MCP server would have stayed advertised, because the gateway
+  pings a server to confirm it has died before withdrawing its tools. The
+  stdio and HTTP transports share the pinned revision, and a test fails if it
+  is changed to a stateless one.
+- A stdio MCP server that answers the handshake with the stateless 2026-07-28
+  revision now fails initialization with an error naming the revision. Under
+  v1.6.1 such a server failed with an unrecognised-version error. The new
+  library would accept it, leaving the gateway unable to detect the server
+  exiting.
+- When a stdio MCP tool call is cancelled or times out, the gateway now sends
+  the server a `notifications/cancelled` notification, as the MCP
+  specification describes. v1.6.1 abandoned the request without notifying the
+  server.
+
+### Known limitations
+
+- Dashboard session tokens remain in `sessionStorage` to preserve sign-in
+  across reloads. The cleartext-storage alert is not resolved by this release
+  ([#427](https://github.com/ferro-labs/ai-gateway/issues/427)).
+- The development-only `deepmerge` prototype-poisoning advisory
+  (GHSA-gcqx-w48m-w2h4) still has no patched upstream version.
+
 ## [1.6.1] — 2026-11-15
 
 Security fixes for v1.6.1. No API, configuration, or dashboard sign-in changes.
