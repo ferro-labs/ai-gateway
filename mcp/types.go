@@ -7,7 +7,11 @@
 // integrates with gateway.Route.
 package mcp
 
-import "encoding/json"
+import (
+	"encoding/json"
+
+	mcpgo "github.com/mark3labs/mcp-go/mcp"
+)
 
 // MCP protocol method names used in JSON-RPC calls.
 const (
@@ -15,6 +19,21 @@ const (
 	mcpMethodToolsList  = "tools/list"
 	mcpMethodToolsCall  = "tools/call"
 )
+
+// protocolVersion is the MCP revision the gateway requests, on both transports.
+//
+// It is the gateway's decision, not the library's "latest". mcp-go v1 moved
+// LATEST_PROTOCOL_VERSION to the 2026-07-28 stateless core, which has no session
+// and on which Client.Ping succeeds without any I/O. The registry confirms a
+// suspected dead server with a ping before withdrawing its tools
+// (watchTransport), so on that core a crashed stdio server would stay advertised
+// and every call to it would fail.
+//
+// LATEST_LEGACY_PROTOCOL_VERSION is the newest revision negotiated through
+// initialize — the stateful core the client, registry and executor are built
+// on. Moving to the stateless core is a feature with its own death-detection
+// design (#360, #361), not something a dependency bump should do on its own.
+const protocolVersion = mcpgo.LATEST_LEGACY_PROTOCOL_VERSION
 
 // ─── JSON-RPC 2.0 ────────────────────────────────────────────────────────────
 

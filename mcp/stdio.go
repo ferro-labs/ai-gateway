@@ -87,7 +87,14 @@ func (c *stdioClient) Exited() <-chan struct{} { return c.exited }
 // server suspected of having died is in fact gone. A live server answers; a
 // transport whose reader already saw stdout EOF fails immediately without any
 // I/O.
-func (c *stdioClient) Ping(ctx context.Context) error { return c.inner.Ping(ctx) }
+//
+// The library deprecates Ping because the 2026-07-28 core removed the method;
+// on such a session it succeeds without sending anything. The gateway requests
+// the stateful core (protocolVersion, guarded by TestProtocolVersionIsStateful),
+// where ping is a mandatory server method and this probe is real.
+func (c *stdioClient) Ping(ctx context.Context) error {
+	return c.inner.Ping(ctx) //nolint:staticcheck // SA1019: stateful core only; see protocolVersion
+}
 
 // newStdioClient creates a stdio MCP client by launching command with args.
 // name identifies the server in log records.
@@ -290,7 +297,10 @@ func drainStderr(r io.Reader, server string) {
 // mark3labs automatically sends the notifications/initialized notification.
 func (c *stdioClient) Initialize(ctx context.Context) (*ServerInfo, error) {
 	req := mcpgo.InitializeRequest{}
-	req.Params.ProtocolVersion = mcpgo.LATEST_PROTOCOL_VERSION
+	// A stateful revision keeps the library on the initialize handshake; a
+	// stateless one would have it try server/discover first, and its Ping would
+	// stop reaching the server. See protocolVersion.
+	req.Params.ProtocolVersion = protocolVersion
 	req.Params.ClientInfo = mcpgo.Implementation{
 		Name:    "ferro-ai-gateway",
 		Version: version.Short(),
@@ -320,6 +330,20 @@ func (c *stdioClient) Initialize(ctx context.Context) (*ServerInfo, error) {
 				unsupported.Version, mcpgo.ValidProtocolVersions, err)
 		}
 		return nil, fmt.Errorf("mcp stdio initialize: %w", err)
+	}
+
+	// The library accepts any revision it knows. A server answering initialize
+	// with a stateless one — which that handshake cannot negotiate — or a
+	// server/discover, were the request ever to ask for a stateless revision,
+	// switches the session to the core where Ping succeeds without I/O, and the
+	// registry could then never confirm this server's death. Refused rather than
+	// run half-supervised; Close reaps the subprocess like any failed handshake.
+	if mcpgo.IsModernProtocol(result.ProtocolVersion) {
+		return nil, fmt.Errorf(
+			"mcp stdio initialize: server answered with protocol version %q, a stateless revision that "+
+				"initialize cannot negotiate and on which the gateway cannot detect the server exiting; "+
+				"the gateway requested %q",
+			result.ProtocolVersion, protocolVersion)
 	}
 
 	return &ServerInfo{

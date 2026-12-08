@@ -11,7 +11,7 @@ require (
 	github.com/aws/smithy-go v1.27.6
 	github.com/go-chi/chi/v5 v5.4.0
 	github.com/lib/pq v1.12.3
-	github.com/mark3labs/mcp-go v0.57.0
+	github.com/mark3labs/mcp-go v1.8.0
 	github.com/openai/openai-go v1.12.0
 	github.com/prometheus/client_golang v1.23.2
 	github.com/prometheus/client_model v0.6.2

@@ -3,6 +3,8 @@ package mcp
 import (
 	"encoding/json"
 	"testing"
+
+	mcpgo "github.com/mark3labs/mcp-go/mcp"
 )
 
 func TestMCPServerConfigDefaults(t *testing.T) {
@@ -80,5 +82,20 @@ func TestToolRoundTrip(t *testing.T) {
 	}
 	if got.Name != "list_dir" {
 		t.Errorf("name mismatch: %q", got.Name)
+	}
+}
+
+// TestProtocolVersionIsStateful guards the revision the gateway requests. The
+// registry confirms a suspected dead server with a ping before withdrawing its
+// tools, and on the stateless core (2026-07-28 onward) Client.Ping succeeds
+// without any I/O — a crashed stdio server would stay advertised. Moving to that
+// core needs a death signal that does not depend on ping first.
+func TestProtocolVersionIsStateful(t *testing.T) {
+	if mcpgo.IsModernProtocol(protocolVersion) {
+		t.Fatalf("protocolVersion = %q is a stateless revision; dead-server detection depends on ping, "+
+			"which that core does not have", protocolVersion)
+	}
+	if !mcpgo.IsValidProtocolVersion(protocolVersion) {
+		t.Fatalf("protocolVersion = %q is not a revision the MCP library knows", protocolVersion)
 	}
 }
