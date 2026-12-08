@@ -332,6 +332,20 @@ func (c *stdioClient) Initialize(ctx context.Context) (*ServerInfo, error) {
 		return nil, fmt.Errorf("mcp stdio initialize: %w", err)
 	}
 
+	// The library accepts any revision it knows. A server answering initialize
+	// with a stateless one — which that handshake cannot negotiate — or a
+	// server/discover, were the request ever to ask for a stateless revision,
+	// switches the session to the core where Ping succeeds without I/O, and the
+	// registry could then never confirm this server's death. Refused rather than
+	// run half-supervised; Close reaps the subprocess like any failed handshake.
+	if mcpgo.IsModernProtocol(result.ProtocolVersion) {
+		return nil, fmt.Errorf(
+			"mcp stdio initialize: server answered with protocol version %q, a stateless revision that "+
+				"initialize cannot negotiate and on which the gateway cannot detect the server exiting; "+
+				"the gateway requested %q",
+			result.ProtocolVersion, protocolVersion)
+	}
+
 	return &ServerInfo{
 		Name:    result.ServerInfo.Name,
 		Version: result.ServerInfo.Version,

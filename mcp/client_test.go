@@ -11,8 +11,6 @@ import (
 	"testing"
 	"time"
 
-	mcpgo "github.com/mark3labs/mcp-go/mcp"
-
 	"github.com/ferro-labs/ai-gateway/internal/httpclient"
 )
 
@@ -92,7 +90,7 @@ func mustMarshal(v any) json.RawMessage {
 // decoder that read the wrong level and neither would say so.
 func initializeResult(name, version string) json.RawMessage {
 	return mustMarshal(map[string]any{
-		"protocolVersion": mcpgo.LATEST_PROTOCOL_VERSION,
+		"protocolVersion": protocolVersion,
 		"capabilities":    map[string]any{"tools": map[string]any{}},
 		"serverInfo":      map[string]string{"name": name, "version": version},
 	})
@@ -132,7 +130,7 @@ func TestClientInitialize_ReadsNestedServerInfo(t *testing.T) {
 			"protocolVersion":%q,
 			"capabilities":{"tools":{"listChanged":true}},
 			"serverInfo":{"name":"everything","version":"1.2.3"}
-		}}`, req.ID, mcpgo.LATEST_PROTOCOL_VERSION)
+		}}`, req.ID, protocolVersion)
 	}))
 	defer srv.Close()
 
@@ -145,8 +143,8 @@ func TestClientInitialize_ReadsNestedServerInfo(t *testing.T) {
 			info.Name, info.Version, "everything", "1.2.3")
 	}
 	// The fields that really are top-level must keep coming from the top level.
-	if info.ProtocolVersion != mcpgo.LATEST_PROTOCOL_VERSION {
-		t.Errorf("ProtocolVersion = %q, want %q", info.ProtocolVersion, mcpgo.LATEST_PROTOCOL_VERSION)
+	if info.ProtocolVersion != protocolVersion {
+		t.Errorf("ProtocolVersion = %q, want %q", info.ProtocolVersion, protocolVersion)
 	}
 	if info.Capabilities.Tools == nil || !info.Capabilities.Tools.ListChanged {
 		t.Errorf("Capabilities = %+v, want the server's advertised tools capability", info.Capabilities)
