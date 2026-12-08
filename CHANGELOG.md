@@ -31,6 +31,8 @@ or stdio MCP servers; the MCP behaviour changes below affect only stdio servers.
   argument injection, GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
   GHSA-w3gc-668g-rf8f) and `ws` 8.23.1 (GHSA-37g9-w4hg-h9qr) are updated in
   the lockfile.
+- The development-only `deepmerge` advisory (GHSA-gcqx-w48m-w2h4), a known
+  limitation of v1.6.1, was withdrawn by GitHub on 2026-11-16.
 
 ### Changed
 
@@ -56,8 +58,6 @@ or stdio MCP servers; the MCP behaviour changes below affect only stdio servers.
 - Dashboard session tokens remain in `sessionStorage` to preserve sign-in
   across reloads. The cleartext-storage alert is not resolved by this release
   ([#427](https://github.com/ferro-labs/ai-gateway/issues/427)).
-- The development-only `deepmerge` prototype-poisoning advisory
-  (GHSA-gcqx-w48m-w2h4) still has no patched upstream version.
 
 ## [1.6.1] — 2026-11-15
 
