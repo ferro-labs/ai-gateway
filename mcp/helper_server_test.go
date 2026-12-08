@@ -5,8 +5,6 @@ import (
 	"encoding/json"
 	"os"
 	"testing"
-
-	mcpgo "github.com/mark3labs/mcp-go/mcp"
 )
 
 // The stdio death-detection tests need a subprocess that really speaks MCP:
@@ -78,7 +76,8 @@ func runHelperMCPServer(mode string) {
 			ID     *json.RawMessage `json:"id"`
 			Method string           `json:"method"`
 			Params struct {
-				Name string `json:"name"`
+				Name            string `json:"name"`
+				ProtocolVersion string `json:"protocolVersion"`
 			} `json:"params"`
 		}
 		if err := dec.Decode(&req); err != nil {
@@ -95,7 +94,7 @@ func runHelperMCPServer(mode string) {
 			os.Exit(1)
 		}
 
-		if err := writeHelperResponse(out, *req.ID, helperResult(req.Method)); err != nil {
+		if err := writeHelperResponse(out, *req.ID, helperResult(req.Method, req.Params.ProtocolVersion)); err != nil {
 			os.Exit(1)
 		}
 
@@ -107,14 +106,16 @@ func runHelperMCPServer(mode string) {
 	}
 }
 
-// helperResult builds the result payload for one MCP method.
-func helperResult(method string) any {
+// helperResult builds the result payload for one MCP method. requested is the
+// protocolVersion an initialize request asked for.
+func helperResult(method, requested string) any {
 	switch method {
 	case "initialize":
 		return map[string]any{
-			// Echoing the client's latest version keeps the handshake valid
-			// without pinning the test to a specific revision of the spec.
-			"protocolVersion": mcpgo.LATEST_PROTOCOL_VERSION,
+			// Accept the revision the client asked for, as a server supporting it
+			// does. Answering with a library constant instead would let the fixture
+			// negotiate something production never requests.
+			"protocolVersion": requested,
 			"capabilities":    map[string]any{"tools": map[string]any{}},
 			"serverInfo":      map[string]string{"name": "ferro-helper", "version": "0"},
 		}

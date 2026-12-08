@@ -291,12 +291,12 @@ func (r *Registry) watchTransport(name string, client mcpClient, exited <-chan s
 		}
 
 		// Probe only a server the registry has published as ready. Until then
-		// the handshake owns the transport — the client library tracks its own
-		// initialized state without synchronisation, so a concurrent ping races
-		// it (mark3labs/mcp-go#935) — and there is nothing to withdraw in any
-		// case. Observing ready under r.mu orders this goroutine after that
-		// handshake, which is what makes the probe safe; keep that ordering
-		// until the upstream field is synchronised.
+		// the handshake owns the transport and there is nothing to withdraw; a
+		// ping sent before it completes fails with "client not initialized",
+		// which says nothing about the process. Observing ready under r.mu
+		// orders this goroutine after the handshake. (It also once sidestepped
+		// an unsynchronised field in the client library, mark3labs/mcp-go#935,
+		// fixed upstream before v0.57.0.)
 		if ready {
 			ctx, cancel := context.WithTimeout(r.stopCtx, transportProbeTimeout)
 			err := probe.Ping(ctx)

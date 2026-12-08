@@ -64,11 +64,9 @@ func NewClient(endpoint string, headers map[string]string, timeout time.Duration
 // requests. Safe to call again — it will re-initialize the session.
 func (c *Client) Initialize(ctx context.Context) (*ServerInfo, error) {
 	params := map[string]any{
-		// The revision this build speaks, taken from the same library constant the
-		// stdio transport hands to mark3labs. Hardcoding it here made the two
-		// transports negotiate different revisions after a dependency bump, with
-		// nothing failing to say so.
-		"protocolVersion": mcpgo.LATEST_PROTOCOL_VERSION,
+		// The revision the gateway speaks, shared with the stdio transport so the
+		// two cannot drift apart. See protocolVersion for why it is pinned.
+		"protocolVersion": protocolVersion,
 		"capabilities":    map[string]any{},
 		"clientInfo": map[string]string{
 			"name":    c.clientName,

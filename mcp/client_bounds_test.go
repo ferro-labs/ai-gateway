@@ -10,8 +10,6 @@ import (
 	"strings"
 	"testing"
 	"time"
-
-	mcpgo "github.com/mark3labs/mcp-go/mcp"
 )
 
 // TestClient_RejectsOversizedResponseBody verifies the success-path read is
@@ -110,10 +108,12 @@ func TestClient_SSEMultiLineDataField(t *testing.T) {
 	}
 }
 
-// TestClient_AdvertisesLibraryProtocolVersion pins the HTTP transport to the
-// same protocol revision the stdio transport hands to mark3labs. A literal here
-// silently diverged from the library on every dependency bump.
-func TestClient_AdvertisesLibraryProtocolVersion(t *testing.T) {
+// TestClient_AdvertisesGatewayProtocolVersion pins the HTTP transport to the
+// revision the gateway chose, the same one the stdio transport requests. Both
+// used to read the library's LATEST_PROTOCOL_VERSION, which mcp-go v1 moved to
+// the stateless 2026-07-28 core: a dependency bump changed the wire protocol
+// and this test, asserting the library constant, passed anyway.
+func TestClient_AdvertisesGatewayProtocolVersion(t *testing.T) {
 	var advertised string
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		var req JSONRPCRequest
@@ -129,7 +129,7 @@ func TestClient_AdvertisesLibraryProtocolVersion(t *testing.T) {
 		_ = json.NewEncoder(w).Encode(JSONRPCResponse{
 			JSONRPC: "2.0",
 			ID:      req.ID,
-			Result:  mustMarshal(map[string]any{"protocolVersion": mcpgo.LATEST_PROTOCOL_VERSION}),
+			Result:  mustMarshal(map[string]any{"protocolVersion": params.ProtocolVersion}),
 		})
 	}))
 	defer srv.Close()
@@ -138,13 +138,12 @@ func TestClient_AdvertisesLibraryProtocolVersion(t *testing.T) {
 	if err != nil {
 		t.Fatalf("Initialize: %v", err)
 	}
-	if advertised != mcpgo.LATEST_PROTOCOL_VERSION {
-		t.Errorf("advertised protocolVersion = %q, want the library constant %q",
-			advertised, mcpgo.LATEST_PROTOCOL_VERSION)
+	if advertised != protocolVersion {
+		t.Errorf("advertised protocolVersion = %q, want the gateway's %q", advertised, protocolVersion)
 	}
-	if info.ProtocolVersion != mcpgo.LATEST_PROTOCOL_VERSION {
+	if info.ProtocolVersion != protocolVersion {
 		t.Errorf("ServerInfo.ProtocolVersion = %q, want the server's negotiated %q",
-			info.ProtocolVersion, mcpgo.LATEST_PROTOCOL_VERSION)
+			info.ProtocolVersion, protocolVersion)
 	}
 }
 
