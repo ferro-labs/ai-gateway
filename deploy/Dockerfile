@@ -88,7 +88,7 @@ ARG LDFLAGS="-s -w"
 
 RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="${LDFLAGS}" -o /bin/ferrogw ./cmd/ferrogw
 
-FROM alpine:3.24 AS gateway
+FROM alpine:3.25 AS gateway
 
 RUN apk add --no-cache ca-certificates && \
     addgroup -S ferro && adduser -S ferro -G ferro && \
