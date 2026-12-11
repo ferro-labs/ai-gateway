@@ -40,6 +40,8 @@ func rerankFixtures() map[string]rerankFixture {
 		// Cohere v2: {results:[{index, relevance_score}], meta}. Payload is a top-3
 		// over 5 documents (indices 3,4,0), pre-sorted by the vendor.
 		providers.NameCohere: {model: "rerank-v3.5", numDocs: 5},
+		// AssetFeed: {results:[{index, relevance_score}]} (no meta). Top-3 over 5 documents.
+		providers.NameAssetFeed: {model: "assetfeed/assetfeed-rerank-v1", numDocs: 5},
 		// Together (Cohere-compatible): {results:[{index, relevance_score, document}]}.
 		providers.NameTogether: {model: "mixedbread-ai/mxbai-rerank-large-v2", numDocs: 4},
 		// DeepInfra native: {scores:[…one per document, input order]}; the adapter

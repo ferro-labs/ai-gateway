@@ -7,6 +7,7 @@ import (
 	"github.com/ferro-labs/ai-gateway/pkg/logger"
 	ai21pkg "github.com/ferro-labs/ai-gateway/providers/ai21"
 	anthropicpkg "github.com/ferro-labs/ai-gateway/providers/anthropic"
+	assetfeedpkg "github.com/ferro-labs/ai-gateway/providers/assetfeed"
 	azurefoundrypkg "github.com/ferro-labs/ai-gateway/providers/azure_foundry"
 	azureopenaipkg "github.com/ferro-labs/ai-gateway/providers/azure_openai"
 	bedrockpkg "github.com/ferro-labs/ai-gateway/providers/bedrock"
@@ -208,6 +209,17 @@ var allProviders = []ProviderEntry{
 		},
 		Build: func(cfg ProviderConfig) (Provider, error) {
 			return cloudflarepkg.New(cfg[CfgKeyAPIKey], cfg[CfgKeyAccountID], cfg[CfgKeyBaseURL])
+		},
+	},
+	{
+		ID:           NameAssetFeed,
+		Capabilities: []string{CapabilityChat, CapabilityEmbed, CapabilityRerank},
+		EnvMappings: []EnvMapping{
+			{CfgKeyAPIKey, "ASSETFEED_API_KEY", true},
+			{CfgKeyBaseURL, "ASSETFEED_BASE_URL", false},
+		},
+		Build: func(cfg ProviderConfig) (Provider, error) {
+			return assetfeedpkg.New(cfg[CfgKeyAPIKey], cfg[CfgKeyBaseURL])
 		},
 	},
 	{

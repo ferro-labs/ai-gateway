@@ -3,6 +3,7 @@ package providers
 import (
 	ai21pkg "github.com/ferro-labs/ai-gateway/providers/ai21"
 	anthropicpkg "github.com/ferro-labs/ai-gateway/providers/anthropic"
+	assetfeedpkg "github.com/ferro-labs/ai-gateway/providers/assetfeed"
 	azurefoundrypkg "github.com/ferro-labs/ai-gateway/providers/azure_foundry"
 	azureopenaipkg "github.com/ferro-labs/ai-gateway/providers/azure_openai"
 	bedrockpkg "github.com/ferro-labs/ai-gateway/providers/bedrock"
@@ -66,6 +67,9 @@ const (
 
 	// NameMistral is the canonical name for the Mistral AI provider.
 	NameMistral = mistralpkg.Name
+
+	// NameAssetFeed is the canonical name for the AssetFeed provider.
+	NameAssetFeed = assetfeedpkg.Name
 
 	// NameCohere is the canonical name for the Cohere provider.
 	NameCohere = coherepkg.Name
@@ -147,6 +151,7 @@ func AllProviderNames() []string {
 	return []string{
 		NameAI21,
 		NameAnthropic,
+		NameAssetFeed,
 		NameAzureFoundry,
 		NameAzureOpenAI,
 		NameBedrock,
