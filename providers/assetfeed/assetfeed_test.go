@@ -69,7 +69,7 @@ func TestEmbedSplitsLargeInputs(t *testing.T) {
 		if body.InputType != "document" {
 			t.Errorf("input_type = %q, want document", body.InputType)
 		}
-		var items []string
+		items := make([]string, 0, len(body.Input))
 		for i := range body.Input {
 			items = append(items, fmt.Sprintf(`{"object":"embedding","index":%d,"embedding":[%s]}`, i, body.Input[i]))
 		}
@@ -134,8 +134,17 @@ func TestRerankTooManyDocuments(t *testing.T) {
 	}
 }
 
+func TestRerankNegativeTopN(t *testing.T) {
+	p, _ := New("k", "http://127.0.0.1:1")
+	n := -1
+	_, err := p.Rerank(context.Background(), core.RerankRequest{Model: "m", Query: "q", Documents: []string{"a"}, TopN: &n})
+	if core.ParseStatusCode(err) != http.StatusBadRequest {
+		t.Fatalf("status = %d, want 400 (err=%v)", core.ParseStatusCode(err), err)
+	}
+}
+
 func TestUpstreamErrorStatus(t *testing.T) {
-	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
 		w.WriteHeader(http.StatusPaymentRequired)
 		_, _ = w.Write([]byte(`{"error":{"message":"insufficient credits"}}`))
 	}))

@@ -33,6 +33,9 @@ func (p *Provider) Rerank(ctx context.Context, req core.RerankRequest) (*core.Re
 		return nil, core.StatusError(Name, http.StatusBadRequest,
 			fmt.Sprintf("too many documents: %d (maximum %d)", len(req.Documents), maxRerankDocuments))
 	}
+	if req.TopN != nil && *req.TopN < 0 {
+		return nil, core.StatusError(Name, http.StatusBadRequest, fmt.Sprintf("top_n must not be negative: %d", *req.TopN))
+	}
 	body := rerankRequest{Model: req.Model, Query: req.Query, Documents: req.Documents}
 	if req.TopN != nil && *req.TopN > 0 {
 		n := min(*req.TopN, len(req.Documents))

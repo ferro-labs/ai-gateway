@@ -92,8 +92,9 @@ func Fixtures() map[string]Fixture {
 // Bedrock and Vertex AI use an SDK transport, not the shared providerhttp client.
 func Uncovered() map[string]string {
 	return map[string]string{
-		providers.NameBedrock:  "AWS SDK transport (SigV4); does not use the shared providerhttp client",
-		providers.NameVertexAI: "GCP OAuth SDK transport; does not use the shared providerhttp client",
+		providers.NameAssetFeed: "embeddings and rerank only; no chat endpoint to stub",
+		providers.NameBedrock:   "AWS SDK transport (SigV4); does not use the shared providerhttp client",
+		providers.NameVertexAI:  "GCP OAuth SDK transport; does not use the shared providerhttp client",
 	}
 }
 

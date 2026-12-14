@@ -5,6 +5,14 @@ All notable changes to Ferro Labs AI Gateway are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- AssetFeed provider (`assetfeed`) for embeddings and rerank, configured with
+  `ASSETFEED_API_KEY` and optionally `ASSETFEED_BASE_URL`. Chat completions are
+  not supported and answer 501.
+
 ## [1.6.1] — 2026-11-15
 
 Security fixes for v1.6.1. No API, configuration, or dashboard sign-in changes.
