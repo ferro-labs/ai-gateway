@@ -2541,6 +2541,60 @@
       }
     }
   },
+  "anthropic/claude-fable-5-2": {
+    "provider": "anthropic",
+    "model_id": "claude-fable-5-2",
+    "display_name": "claude-fable-5-2",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": 0.19999999999999998,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-23",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-23",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "5ee5baacec00e0f8444f99bcfed56af4a766d3f0c8ba327fa884b751fcb8dd37",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "anthropic/claude-haiku-4-5": {
     "provider": "anthropic",
     "model_id": "claude-haiku-4-5",
@@ -2673,9 +2727,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": null,
+      "input_per_m_tokens": 0.09999999999999999,
       "output_per_m_tokens": 0.5,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.01,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -2706,8 +2760,72 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev+openrouter",
-    "updated_at": "2026-10-12",
-    "tier": "standard"
+    "updated_at": "2026-10-19",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "b83762b7de1bdf7f56dc1126492bcef2b7f232bea70847edd27f23665a61d6e6",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "anthropic/claude-mythos-5": {
+    "provider": "anthropic",
+    "model_id": "claude-mythos-5",
+    "display_name": "claude-mythos-5",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 10.0,
+      "output_per_m_tokens": 50.0,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+openrouter",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://openrouter.ai/api/v1/models",
+        "verified_at": "2026-12-07",
+        "confidence": "medium",
+        "verified_by": "scraper-openrouter",
+        "snapshot_sha256": "f0fde8b9da713c9058cd9239b6eae3f8afa8105b880a04391644cf8773061072",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "anthropic/claude-opus-4-1": {
     "provider": "anthropic",
@@ -11305,8 +11423,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-26",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "080ec237bd959a62289a5803f215adcbfd23095ea9dc13dcc3f8b83b54baf73d",
         "snapshot_branch": "snapshots"
@@ -11521,8 +11639,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-26",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "a658cc31afa74dd208674ad395a04e1f346085161433f1bc9329f6377cae1fc8",
         "snapshot_branch": "snapshots"
@@ -11575,8 +11693,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-26",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "95fd919374bda80dc0391a0dfc757aa3b6f048006fc5badbd44fa336f458b9df",
         "snapshot_branch": "snapshots"
@@ -11683,8 +11801,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-26",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "f4406006ae6df2284577a16b811e0b99ed43f026159be957af3936b140016d9c",
         "snapshot_branch": "snapshots"
@@ -12331,8 +12449,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-26",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "6a644d4aa315a27e94dfbb681dd59a87a3da79dc9e367cca98912d084a806166",
         "snapshot_branch": "snapshots"
@@ -13105,7 +13223,7 @@
     "pricing": {
       "input_per_m_tokens": 4.0,
       "output_per_m_tokens": 20.0,
-      "cache_read_per_m_tokens": 0.5,
+      "cache_read_per_m_tokens": 0.39999999999999997,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -13136,15 +13254,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-09-21",
+    "updated_at": "2026-10-26",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-10-26",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "e5991d506ad00a7a4cfbe10724dffa734e1424b18cf80d7367679a0979b8f27c",
+        "snapshot_sha256": "6d1923fcbf0f0a2a8504478613f488890555b3bf485953ab6411c54e47268615",
         "snapshot_branch": "snapshots"
       }
     }
@@ -13415,6 +13533,168 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "a09bad87ce45d469bbe95f787df102cb2f48234d204b7619a8b8ea009face7ad",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "azure/gpt-6.1-terra": {
+    "provider": "azure",
+    "model_id": "gpt-6.1-terra",
+    "display_name": "gpt-6.1-terra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.0,
+      "output_per_m_tokens": 5.0,
+      "cache_read_per_m_tokens": 0.049999999999999996,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "727723d18a9bb6230bb9d4c070ea985dd9287a0c30fa7685e0edd4c059934dcb",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "azure/gpt-6.2-astra": {
+    "provider": "azure",
+    "model_id": "gpt-6.2-astra",
+    "display_name": "gpt-6.2-astra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": 0.39999999999999997,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "e9eca2e921438db236e61cd5d116e1bb906f448b78a3fdf6cc86eecd33e5c97f",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "azure/gpt-6.2-sol": {
+    "provider": "azure",
+    "model_id": "gpt-6.2-sol",
+    "display_name": "gpt-6.2-sol",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 2.0,
+      "output_per_m_tokens": 10.0,
+      "cache_read_per_m_tokens": 0.09999999999999999,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "a190bc322a83bea117d51a04bbdc9b514e5c335fe9b556fe6966c8393c3a669e",
         "snapshot_branch": "snapshots"
       }
     }
@@ -13751,10 +14031,10 @@
       },
       "context": {
         "url": "https://models.dev/api.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
         "verified_by": "scraper-models_dev",
-        "snapshot_sha256": "d5ef10e164d03494dc3aaf3974a952a6d5da17d6d25cd009c066b80ceb3c653a",
+        "snapshot_sha256": "893c727939632468e7a29d3fa8389a6a5addf41d7029393c49ea190fe853c878",
         "snapshot_branch": "snapshots"
       }
     }
@@ -13768,7 +14048,7 @@
     "max_output_tokens": 0,
     "pricing": {
       "input_per_m_tokens": 5.0,
-      "output_per_m_tokens": null,
+      "output_per_m_tokens": 10.0,
       "cache_read_per_m_tokens": 1.25,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -13800,7 +14080,7 @@
       "successor": null
     },
     "source": "https://models.dev/openai/gpt-image-1.5",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-16",
     "tier": "flagship",
     "sources": {
       "pricing": {
@@ -14106,11 +14386,19 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "high",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "7c92450bea5375fac56989c9562b8024121c4cb55aedee475eb16187a5ca9fe7",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "a31f83d472803b27c54be7378be99ef5e5b70d49b8b49a23f197365d7d70ce61",
+        "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "0c2190728b04caa71c0f16ed985cf4769952fd11952b4eb983f22ca0422cf473",
         "snapshot_branch": "snapshots"
       }
     }
@@ -15128,7 +15416,7 @@
       "successor": null
     },
     "source": "https://models.dev/mistral/mistral-large-latest",
-    "updated_at": "2026-10-05",
+    "updated_at": "2026-11-23",
     "tier": "standard",
     "sources": {
       "pricing": {
@@ -32888,10 +33176,12 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://models.dev/anthropic/claude-3-5-sonnet-20240620",
-        "verified_at": "2026-02-28",
-        "confidence": "low",
-        "verified_by": "import:v1"
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "medium",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "4240697548183aa503456e0febe6888bf1c46d633db11f0b0a648474465cacb2",
+        "snapshot_branch": "snapshots"
       }
     }
   },
@@ -32941,10 +33231,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-11-09",
         "confidence": "medium",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "7ef7ab0b364f59f1e3b48f25ebed1a9120e8d3e7783557de71e3555e7722d398",
+        "snapshot_sha256": "428cdb60421ea2743f53e654791163d29d79f1fc8cebaad8e6c3227b234a65fd",
         "snapshot_branch": "snapshots"
       }
     }
@@ -33474,10 +33764,12 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://models.dev/anthropic/claude-3-5-sonnet-20240620",
-        "verified_at": "2026-02-28",
-        "confidence": "low",
-        "verified_by": "import:v1"
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "medium",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "0a02096576d811d7b482249d2c7777ebaa2588ee1cf5d2282c7dc894a40e2408",
+        "snapshot_branch": "snapshots"
       }
     }
   },
@@ -33581,10 +33873,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-11-09",
         "confidence": "medium",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "7ef7ab0b364f59f1e3b48f25ebed1a9120e8d3e7783557de71e3555e7722d398",
+        "snapshot_sha256": "bd393ddeecf19176977b5b1a45957accd5c51797dbb549a4ecbca9908598099e",
         "snapshot_branch": "snapshots"
       }
     }
@@ -39997,10 +40289,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-02",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "6d6ae8921243a656e05f5907c83e8a8f7d209483f948e594c8876f789537f02a",
+        "snapshot_sha256": "a30621810a83102a6444a5be963251592377a649c574c17f649a56b0a8b41ffa",
         "snapshot_branch": "snapshots"
       },
       "context": {
@@ -40059,10 +40351,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-02",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "95c0a90aad3ab5bbffcc3df402f4f4eeba1db42a10b8f40daaa997fc437c8fc0",
+        "snapshot_sha256": "6ccdce5ce9c3c1a318f21dac06735ea7bd83703ea49153b16a56b240f503442b",
         "snapshot_branch": "snapshots"
       },
       "context": {
@@ -40121,10 +40413,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-02",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "2204eb8f425aa6657f552bf3ecf7caff6f7848594d9d952e0ba4bee9d07c81b7",
+        "snapshot_sha256": "1fe6d1f93aaf2bcabb002f01ac87163e308a44eef6188f19467c1a1d8c9b87da",
         "snapshot_branch": "snapshots"
       },
       "context": {
@@ -40237,10 +40529,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-02",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "c58ee71c95bcea3b2e19c5f5c08d0cd5117892870cdf431a26328c3c0a895023",
+        "snapshot_sha256": "ad1462f65e1efc97950dc9ccee2a583ad6a04c89e6cd13d2646b1b2d88eb6a25",
         "snapshot_branch": "snapshots"
       },
       "context": {
@@ -40414,11 +40706,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "53585f8fcf919a78d58600fd830a8a52000679a7c49d99dadff08d75ab9a39a0",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "645d145c1ab80ac8461cd5dcfe2d5ca40ce0fa06c329e632d9622ae05603a64b",
         "snapshot_branch": "snapshots"
       }
     }
@@ -40477,6 +40769,104 @@
       }
     }
   },
+  "databricks/databricks-glm-5-3": {
+    "provider": "databricks",
+    "model_id": "databricks-glm-5-3",
+    "display_name": "databricks-glm-5-3",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.4,
+      "output_per_m_tokens": 4.399990000000001,
+      "cache_read_per_m_tokens": 0.25998,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "e51ebef7197680073387d3a78ff78b4106ef67c005110d479059ea3e086a61fd",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "databricks/databricks-glm-5-4": {
+    "provider": "databricks",
+    "model_id": "databricks-glm-5-4",
+    "display_name": "databricks-glm-5-4",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.4,
+      "output_per_m_tokens": null,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-15",
+    "tier": "standard"
+  },
   "databricks/databricks-gpt-5": {
     "provider": "databricks",
     "model_id": "databricks-gpt-5",
@@ -40523,10 +40913,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-02",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "9484e209c3a319d0105e385d3677b0fb2b2951f79729a5138632f212bbc20c59",
+        "snapshot_sha256": "07c92dc95c93aeefd45e85e300dd06fd9a4655e8ade526bfcd9a55125c54b9f0",
         "snapshot_branch": "snapshots"
       }
     }
@@ -40577,10 +40967,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-02",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "5966a2950c584a6939a0458a72baf3b2492d14ee0e6172c280d97d6687f11a58",
+        "snapshot_sha256": "a57f83dafe9adf9c889b81759fae61b302c3b9a61531655c9a6d1d83b368e80f",
         "snapshot_branch": "snapshots"
       }
     }
@@ -40639,6 +41029,60 @@
       }
     }
   },
+  "databricks/databricks-gpt-5-3-codex": {
+    "provider": "databricks",
+    "model_id": "databricks-gpt-5-3-codex",
+    "display_name": "databricks-gpt-5-3-codex",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.75,
+      "output_per_m_tokens": 14.0,
+      "cache_read_per_m_tokens": 0.175,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "b6c9a56585237b0333d396658985c34a14899838c3f51edb92af0f2d0ecf053a",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "databricks/databricks-gpt-5-mini": {
     "provider": "databricks",
     "model_id": "databricks-gpt-5-mini",
@@ -40685,10 +41129,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-02",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "e3f9a3d438614f6da9662478436f132bac5fa17036933e0a794b1efdd6140dce",
+        "snapshot_sha256": "4cee702a1d75788e31367ea7207aef08c626acbd9b2d6f24780f412d55752c52",
         "snapshot_branch": "snapshots"
       }
     }
@@ -40739,10 +41183,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-02",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "a1dde232c3794b27ac7be68c029b7d43ef85cf75a9f3d759bc3ce5dc67ec471a",
+        "snapshot_sha256": "a8dfe32d36cd0b7fe47f6de65a9063d309de6d30d037c98d9aff1c4b9c40d87f",
         "snapshot_branch": "snapshots"
       }
     }
@@ -40792,11 +41236,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-10-26",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "00aa9fed9582df323450e0dae52eadbb107b42f4881701bceafed0681a1c9d60",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "24c9f42f0630c738efb990211e9935747d340bae8870dd0776725fcc6038b627",
         "snapshot_branch": "snapshots"
       }
     }
@@ -40846,11 +41290,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-10-26",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "ac89305fa3d5b84d046440adda80adbf914921d59f747ebb36576d39742e17b0",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "8e7c2c8f8323807a3164452a548bb5a397909872176d5d84a8e479bf8a0e8054",
         "snapshot_branch": "snapshots"
       }
     }
@@ -41006,11 +41450,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "691695680554a71765eeec85687822b53549ea193566b1870849b12beab9e099",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "1ed2b2065a0b9656faded7c7b78937933599c7420a3c9bf86449ac0a740d7b8e",
         "snapshot_branch": "snapshots"
       }
     }
@@ -41114,11 +41558,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "7e5a2dae6e029b2eb7791e9d55cc2b9bd2a36c741d21728323827531b1f4760d",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "733b6ba66f23a19321faf7146757df975c6b739941fa6fcaf8fdb334bbbaab97",
         "snapshot_branch": "snapshots"
       }
     }
@@ -41168,11 +41612,11 @@
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
-        "verified_by": "scraper-litellm",
-        "snapshot_sha256": "070e6f6f3b6bf82dbef81ca60d30fc7ce6bc736f123be960a6d1da313f3dc327",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "6bac7aad1f124e03635ca44179c02313ba848dbaefe00a40698d7b886cbd4c24",
         "snapshot_branch": "snapshots"
       }
     }
@@ -43705,8 +44149,8 @@
     "context_window": 32768,
     "max_output_tokens": 32768,
     "pricing": {
-      "input_per_m_tokens": 0.12,
-      "output_per_m_tokens": 0.39,
+      "input_per_m_tokens": 0.36,
+      "output_per_m_tokens": 0.39999999999999997,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -43738,15 +44182,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "d003704d8de0170154644c55c00f65654d276883955313228f976388aace54b8",
+        "snapshot_sha256": "d8f882afe00fdd85a9de7175427bfa2d7b5c16d68a661b9d5f9975aec177fece",
         "snapshot_branch": "snapshots"
       }
     }
@@ -43867,7 +44311,7 @@
     "context_window": 40960,
     "max_output_tokens": 40960,
     "pricing": {
-      "input_per_m_tokens": 0.06,
+      "input_per_m_tokens": 0.12,
       "output_per_m_tokens": 0.24,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
@@ -43900,15 +44344,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "23138ffed7772490b31f2222739d707ff743e0ce8877f671ea52c449b752c293",
+        "snapshot_sha256": "61b0bef0a6d2935a816d7ad22c08ded4317a622192444a189f04403f0e251454",
         "snapshot_branch": "snapshots"
       }
     }
@@ -45201,8 +45645,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "db27a8b7acfa76bc4ec7108ca83b5cbba53a612a8f9c8cf4d88f0b3ed0ff34da",
         "snapshot_branch": "snapshots"
@@ -45217,8 +45661,8 @@
     "context_window": 131072,
     "max_output_tokens": 131072,
     "pricing": {
-      "input_per_m_tokens": 0.65,
-      "output_per_m_tokens": 0.75,
+      "input_per_m_tokens": 0.85,
+      "output_per_m_tokens": 0.85,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -45250,15 +45694,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "a9634e2a421df5436ad2ffcb68baa21f8ec5c5e4ee3df92f4d43681800feb5c8",
+        "snapshot_sha256": "c8851b2e1e1f05b3799881b7da59031b07ea321d047ae2b46a195aff9cf9c905",
         "snapshot_branch": "snapshots"
       }
     }
@@ -45421,6 +45865,60 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "9892732cdcdfd6b543abb46064324cc24c254b6c99cc4e2404f90618c78e90e8",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/XiaomiMiMo/MiMo-V2.6-Flash": {
+    "provider": "deepinfra",
+    "model_id": "XiaomiMiMo/MiMo-V2.6-Flash",
+    "display_name": "XiaomiMiMo/MiMo-V2.6-Flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.14,
+      "output_per_m_tokens": 0.28,
+      "cache_read_per_m_tokens": 0.0028,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-23",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-23",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "714212be17c501038cda239ed45b732bdb69db5357d15f30242f8b0d4bfca647",
         "snapshot_branch": "snapshots"
       }
     }
@@ -45641,6 +46139,60 @@
       }
     }
   },
+  "deepinfra/anthropic/claude-fable-5": {
+    "provider": "deepinfra",
+    "model_id": "anthropic/claude-fable-5",
+    "display_name": "anthropic/claude-fable-5",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 10.0,
+      "output_per_m_tokens": 50.0,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-10-19",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "d249e3005e47df835a8cb09bc9176a5d4f1c35d1987c8eb5d17b4bc4f6936b5e",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "deepinfra/deepseek-ai/DeepSeek-R1": {
     "provider": "deepinfra",
     "model_id": "deepseek-ai/DeepSeek-R1",
@@ -45705,7 +46257,7 @@
     "pricing": {
       "input_per_m_tokens": 0.5,
       "output_per_m_tokens": 2.15,
-      "cache_read_per_m_tokens": 0.4,
+      "cache_read_per_m_tokens": 0.35,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -45736,15 +46288,15 @@
       "successor": null
     },
     "source": "https://models.dev/deepinfra/deepseek-ai/DeepSeek-R1-0528",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "e9f947cfd2ae7cece52de36c3b6dfee848eaf5e4029cbe4c74de77589c333428",
+        "snapshot_sha256": "f0619ecd4fe2582161e9dd5df0d166b089428bcb36325d882c2414d7e3690649",
         "snapshot_branch": "snapshots"
       }
     }
@@ -46091,7 +46643,7 @@
     "pricing": {
       "input_per_m_tokens": 0.25,
       "output_per_m_tokens": 0.95,
-      "cache_read_per_m_tokens": 0.216,
+      "cache_read_per_m_tokens": 0.13,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -46122,15 +46674,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
-        "confidence": "medium",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "d6e513518361d190632b22569e9113c3826c8c4e53c6a313959f7dd663524604",
+        "snapshot_sha256": "e0c129395fe3a4b9265c1ea2da8751b2d32a7d3666ae408d719bdfd7474e4bf9",
         "snapshot_branch": "snapshots"
       }
     }
@@ -46305,9 +46857,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.08,
+      "input_per_m_tokens": 0.06,
       "output_per_m_tokens": 0.18,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.015,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -46338,8 +46890,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-08-31",
-    "tier": "standard"
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "12512f20cd6f1b78f687054be00c4a479ff88a7cff9a9aeee25df75bd3cde76f",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "deepinfra/deepseek-ai/DeepSeek-V4-Pro": {
     "provider": "deepinfra",
@@ -46445,6 +47007,60 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "636a286b00552e81bd4a7d39f65ab589eed17cc1689b3501b09536ff4613fa84",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/deepseek-ai/DeepSeek-V4.1-Flash": {
+    "provider": "deepinfra",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "display_name": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.14,
+      "output_per_m_tokens": 0.42,
+      "cache_read_per_m_tokens": 0.004200000000000001,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "ed481165ee930c91cc2bbd05647647443a50ec76d58a73b0a6d1e3746fe33d8c",
         "snapshot_branch": "snapshots"
       }
     }
@@ -46859,8 +47475,8 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.13,
-      "output_per_m_tokens": 0.38,
+      "input_per_m_tokens": 0.19999999999999998,
+      "output_per_m_tokens": 0.39999999999999997,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -46892,15 +47508,123 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-11-09",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "ec91c503f34b413169b51fc7e0f1bcec908de2e781c92c30c9274bec97bac538",
+        "snapshot_sha256": "71738b71e11e74c01d12d86412165eab211d7a5dc093a7ec0468cfb347d02beb",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/google/gemma-4-31B-it-Ultra": {
+    "provider": "deepinfra",
+    "model_id": "google/gemma-4-31B-it-Ultra",
+    "display_name": "google/gemma-4-31B-it-Ultra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.27,
+      "output_per_m_tokens": 0.76,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "05aea79d3c5bc302d818894c180d063025ec95cd72893ea3cdaa4b911d1be6d6",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/google/gemma-4-31B-it-turbo": {
+    "provider": "deepinfra",
+    "model_id": "google/gemma-4-31B-it-turbo",
+    "display_name": "google/gemma-4-31B-it-turbo",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.09,
+      "output_per_m_tokens": 0.33999999999999997,
+      "cache_read_per_m_tokens": 0.049999999999999996,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "c2cb1920f2b722b9d744f309754f108f040827666af75a98f5cc168c32499762",
         "snapshot_branch": "snapshots"
       }
     }
@@ -46955,6 +47679,60 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "b31aa54924afebb1de811dae3e9fd82ebc6d71bd0537e7adf18354cf98e511c2",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/inclusionAI/Ling-3.0-flash": {
+    "provider": "deepinfra",
+    "model_id": "inclusionAI/Ling-3.0-flash",
+    "display_name": "inclusionAI/Ling-3.0-flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.06,
+      "output_per_m_tokens": 0.18,
+      "cache_read_per_m_tokens": 0.012,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "7e1f1d6d2efd8c02b745264afa23c31d1a031f209a7560b1d4035bc0e25fb1d5",
         "snapshot_branch": "snapshots"
       }
     }
@@ -47383,10 +48161,18 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-26",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "daa04858ab21acc93ea4b5d68a047b9f742b1aae21603298c5e0f0c9681e3016",
+        "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-10-26",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "c82c040e92875d72c249aa8dbd334a9ff9de907ce13337dfbe2a2c6431cb0a15",
         "snapshot_branch": "snapshots"
       }
     }
@@ -47616,7 +48402,7 @@
     "max_output_tokens": 131072,
     "pricing": {
       "input_per_m_tokens": 0.02,
-      "output_per_m_tokens": 0.03,
+      "output_per_m_tokens": 0.04,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -47648,15 +48434,69 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "flagship",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "34bd3a5bbe7fe3e6415960f3a205e58ecbc3ffbb4a6f8190a0005519e9f1d982",
+        "snapshot_sha256": "a87ff3700ed6bb20e8c00e91b4b6ba3a9ac8c0ea5aa9c340499a98ee7c5da857",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/meta-models/Muse-Glimmer-30B": {
+    "provider": "deepinfra",
+    "model_id": "meta-models/Muse-Glimmer-30B",
+    "display_name": "meta-models/Muse-Glimmer-30B",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.3,
+      "output_per_m_tokens": 1.2,
+      "cache_read_per_m_tokens": 0.04,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "d65d78e094e4364872c3a95748ac5278abdb4f4d1d7354f7c7652448f500735c",
         "snapshot_branch": "snapshots"
       }
     }
@@ -47761,10 +48601,18 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "ad20c19dae01d90648e58d328a908a51d87aa2c728c98cdbef3cb1806e408bdf",
+        "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "b6656a32049faf631a2ad82356f3186d4ae4307890ecb9dd29b176da2d3b8195",
         "snapshot_branch": "snapshots"
       }
     }
@@ -47777,8 +48625,8 @@
     "context_window": 131072,
     "max_output_tokens": 131072,
     "pricing": {
-      "input_per_m_tokens": 0.02,
-      "output_per_m_tokens": 0.04,
+      "input_per_m_tokens": 0.029,
+      "output_per_m_tokens": 0.03,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -47810,15 +48658,15 @@
       "successor": null
     },
     "source": "https://deepinfra.com/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-30",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "8d163734a4f296a9d7c6fa03a47ccf28b20d37521f6347323ca2205d9add627e",
+        "snapshot_sha256": "189bb00948a938249e64a1b682fc0dd91952c00e24f79109d0a0724526078531",
         "snapshot_branch": "snapshots"
       }
     }
@@ -47869,8 +48717,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "f96b2e70b02a3a52c8964a535e2df252f7ce0e2f8f627ee74a2242be64b2ce3c",
         "snapshot_branch": "snapshots"
@@ -47923,8 +48771,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "8625dbd589b5852c0386a3abf061e67b88d4892d9fb9192f95cd91c2fc2a2d11",
         "snapshot_branch": "snapshots"
@@ -48425,6 +49273,212 @@
       }
     }
   },
+  "deepinfra/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B": {
+    "provider": "deepinfra",
+    "model_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
+    "display_name": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.075,
+      "output_per_m_tokens": 0.39999999999999997,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "365cf13deaab55140bfa791c2ebb731d09a2760ad92918e6efc34b68a6b5886a",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {
+    "provider": "deepinfra",
+    "model_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+    "display_name": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.5,
+      "output_per_m_tokens": 2.2,
+      "cache_read_per_m_tokens": 0.09999999999999999,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "0d6559796eb63537c242fb7a5180917ac8b228f9a96f7167fd7e45d73c91930b",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/nvidia/NVIDIA-Nemotron-3.5-Lightning": {
+    "provider": "deepinfra",
+    "model_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning",
+    "display_name": "nvidia/NVIDIA-Nemotron-3.5-Lightning",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.06,
+      "output_per_m_tokens": 0.16,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
+  },
+  "deepinfra/nvidia/NVIDIA-Nemotron-3.5-Super-VL": {
+    "provider": "deepinfra",
+    "model_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+    "display_name": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.15,
+      "output_per_m_tokens": 0.5,
+      "cache_read_per_m_tokens": 0.02,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "62ef2d9fa9a35fa7f517379d15e0c0164ef772124f4feab9a0f38343df7156bc",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "deepinfra/nvidia/NVIDIA-Nemotron-Nano-9B-v2": {
     "provider": "deepinfra",
     "model_id": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
@@ -48529,6 +49583,68 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "3368b609ddadab907d01d477934b926daef5d6d51e3561fdab46a85a60fbdf31",
+        "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-11-30",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "a11584d26a6cabd1b342182d47977320a04da64fa95b648cc6048870a756ba16",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/openai/gpt-oss-120b-Ultra": {
+    "provider": "deepinfra",
+    "model_id": "openai/gpt-oss-120b-Ultra",
+    "display_name": "openai/gpt-oss-120b-Ultra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.19999999999999998,
+      "output_per_m_tokens": 0.95,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "b93d83ebe90711dd6c8226de83a255a3f6c29ab17f101eb1f09f4afe21a101ae",
         "snapshot_branch": "snapshots"
       }
     }
@@ -48691,6 +49807,60 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "9ce0f9d9f7939154a2adb112cf29513af473e351c294d7f80b782578f392857a",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/tencent/Hy4-preview": {
+    "provider": "deepinfra",
+    "model_id": "tencent/Hy4-preview",
+    "display_name": "tencent/Hy4-preview",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.834,
+      "output_per_m_tokens": 2.501,
+      "cache_read_per_m_tokens": 0.041999999999999996,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-23",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-23",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "87c369cb09a24d1ed5432ad1b0fe09f46a95bd95ffcd574bd0d9ff34cd991ffb",
         "snapshot_branch": "snapshots"
       }
     }
@@ -49177,6 +50347,60 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "6cd2c52d01283ae00cf27d8328141f80bf97d40ca617d2f38bbc3dbd763aafd5",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "deepinfra/zai-org/GLM-5.3-Flash": {
+    "provider": "deepinfra",
+    "model_id": "zai-org/GLM-5.3-Flash",
+    "display_name": "zai-org/GLM-5.3-Flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.15,
+      "output_per_m_tokens": 0.5,
+      "cache_read_per_m_tokens": 0.03,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-23",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-23",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "72d59b0cafc2c7798db9253f154012bd1622347d39e1bf5725446b4499239f3d",
         "snapshot_branch": "snapshots"
       }
     }
@@ -73123,8 +74347,8 @@
     "context_window": 131072,
     "max_output_tokens": 32766,
     "pricing": {
-      "input_per_m_tokens": 0.15,
-      "output_per_m_tokens": 0.6,
+      "input_per_m_tokens": 0.33,
+      "output_per_m_tokens": 0.71,
       "cache_read_per_m_tokens": 0.075,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -73156,7 +74380,7 @@
       "successor": null
     },
     "source": "https://models.dev/groq/openai/gpt-oss-120b",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-12-07",
     "tier": "standard",
     "sources": {
       "pricing": {
@@ -73177,9 +74401,9 @@
     "context_window": 131072,
     "max_output_tokens": 32768,
     "pricing": {
-      "input_per_m_tokens": 0.075,
-      "output_per_m_tokens": 0.3,
-      "cache_read_per_m_tokens": 0.0375,
+      "input_per_m_tokens": 0.16999999999999998,
+      "output_per_m_tokens": 0.36,
+      "cache_read_per_m_tokens": 0.09,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -73210,15 +74434,15 @@
       "successor": null
     },
     "source": "https://models.dev/groq/openai/gpt-oss-20b",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-12-07",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-12-07",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "bc542486560ec81557910366fe131ffee52bfc37131be136c93542c9a582125d",
+        "snapshot_sha256": "e691307973be6a0ce62dedae49da477d837a5eafb3ddf5eda269c5f67ce38881",
         "snapshot_branch": "snapshots"
       }
     }
@@ -73231,9 +74455,9 @@
     "context_window": 131072,
     "max_output_tokens": 65536,
     "pricing": {
-      "input_per_m_tokens": 0.075,
-      "output_per_m_tokens": 0.3,
-      "cache_read_per_m_tokens": 0.037,
+      "input_per_m_tokens": 0.16999999999999998,
+      "output_per_m_tokens": 0.36,
+      "cache_read_per_m_tokens": 0.09,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -73264,15 +74488,15 @@
       "successor": null
     },
     "source": "https://models.dev/groq/openai/gpt-oss-safeguard-20b",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-12-07",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-12-07",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "55076887145bf3fa42d3c6701210461ad17aa1487e5db529689148a4399c2319",
+        "snapshot_sha256": "059f5465bf50c33679b3e44527d9d505695582d707e24da59b442973560567db",
         "snapshot_branch": "snapshots"
       },
       "context": {
@@ -77589,6 +78813,60 @@
       }
     }
   },
+  "minimax/MiniMax-M3.1-Flash": {
+    "provider": "minimax",
+    "model_id": "MiniMax-M3.1-Flash",
+    "display_name": "MiniMax-M3.1-Flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.15,
+      "output_per_m_tokens": 0.6,
+      "cache_read_per_m_tokens": 0.015,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-23",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-23",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "1a66ca015858d2bfcc5ca355a2d80ce8b8575f2f025e14188f8d620c7ff83c5e",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "minimax/speech-02-hd": {
     "provider": "minimax",
     "model_id": "speech-02-hd",
@@ -78115,6 +79393,60 @@
       }
     }
   },
+  "mistral/deepseek-v4-1-flash-1017": {
+    "provider": "mistral",
+    "model_id": "deepseek-v4-1-flash-1017",
+    "display_name": "deepseek-v4-1-flash-1017",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.3,
+      "output_per_m_tokens": 1.2,
+      "cache_read_per_m_tokens": 0.007,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "8faccabe62a4ec6028b5b8cffb25528f4a3dee09c60162e35a60feb07194d79a",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "mistral/devstral-2512": {
     "provider": "mistral",
     "model_id": "devstral-2512",
@@ -78527,7 +79859,7 @@
     "pricing": {
       "input_per_m_tokens": 1.4,
       "output_per_m_tokens": 4.4,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.14,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -78558,8 +79890,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-10-12",
-    "tier": "standard"
+    "updated_at": "2026-10-19",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "b6f6f839a24ccee08b28d05a6a83e1fe5b397568efa8a205c76a0a992965ea6b",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "mistral/labs-devstral-small-2512": {
     "provider": "mistral",
@@ -78793,9 +80135,9 @@
     "context_window": 40000,
     "max_output_tokens": 40000,
     "pricing": {
-      "input_per_m_tokens": 2.0,
-      "output_per_m_tokens": 5.0,
-      "cache_read_per_m_tokens": null,
+      "input_per_m_tokens": 1.5,
+      "output_per_m_tokens": 7.5,
+      "cache_read_per_m_tokens": 0.15,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -78826,15 +80168,15 @@
       "successor": null
     },
     "source": "https://mistral.ai/news/magistral",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-23",
     "tier": "flagship",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-11-23",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "59ce861d710a66377ac75a092f0d855062633363ed1f3e594f746778b10d24c6",
+        "snapshot_sha256": "44a3e504788d7bd05579cea6acd96aefc3e29edb6378da42059e033d230504fa",
         "snapshot_branch": "snapshots"
       }
     }
@@ -78957,7 +80299,7 @@
     "pricing": {
       "input_per_m_tokens": 0.15,
       "output_per_m_tokens": 0.15,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.015,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -78988,8 +80330,72 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-10-12",
-    "tier": "standard"
+    "updated_at": "2026-10-19",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "5bfaf9048025f47bfd0629ab6908777e79c1e2b4835b07c96a74a745de8f3c96",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "mistral/ministral-8b-latest": {
+    "provider": "mistral",
+    "model_id": "ministral-8b-latest",
+    "display_name": "ministral-8b-latest",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.15,
+      "output_per_m_tokens": 0.15,
+      "cache_read_per_m_tokens": 0.015,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-02",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-02",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "46fc7305b549299d8beeda46a0c8386fe56b38258519632126f12707ec01a689",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "mistral/mistral-embed": {
     "provider": "mistral",
@@ -79001,7 +80407,7 @@
     "pricing": {
       "input_per_m_tokens": 0.09999999999999999,
       "output_per_m_tokens": null,
-      "cache_read_per_m_tokens": null,
+      "cache_read_per_m_tokens": 0.01,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -79032,15 +80438,15 @@
       "successor": null
     },
     "source": "https://models.dev/mistral/mistral-embed",
-    "updated_at": "2026-07-06",
+    "updated_at": "2026-11-23",
     "tier": "flagship",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-11-23",
         "confidence": "medium",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "809dfc207da0ef9b2aa9a962dad34bebe0ab4eb780adc42e101112916d6b1428",
+        "snapshot_sha256": "2248542189b7812f4df2d3155f9193e58eaa43b2268cb1d515da7149976fff82",
         "snapshot_branch": "snapshots"
       }
     }
@@ -79323,9 +80729,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": null,
-      "output_per_m_tokens": 2.09,
-      "cache_read_per_m_tokens": null,
+      "input_per_m_tokens": 0.7,
+      "output_per_m_tokens": 2.0999999999999996,
+      "cache_read_per_m_tokens": 0.07,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -79356,8 +80762,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-10-12",
-    "tier": "standard"
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "ac66babc870ca1301a6029bc64facab75917e936924e3a329b160e137b6eec10",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "mistral/mistral-large-latest": {
     "provider": "mistral",
@@ -79367,9 +80783,9 @@
     "context_window": 128000,
     "max_output_tokens": 128000,
     "pricing": {
-      "input_per_m_tokens": 0.5,
-      "output_per_m_tokens": 1.5,
-      "cache_read_per_m_tokens": 0.049999999999999996,
+      "input_per_m_tokens": 0.7,
+      "output_per_m_tokens": 2.0999999999999996,
+      "cache_read_per_m_tokens": 0.07,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -79400,15 +80816,15 @@
       "successor": null
     },
     "source": "https://models.dev/mistral/mistral-large-latest",
-    "updated_at": "2026-10-05",
+    "updated_at": "2026-11-23",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-10-05",
+        "verified_at": "2026-11-23",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "6c6a99cffab7953058a059c68036f17e32274178cd0c9214aef569ab77560c58",
+        "snapshot_sha256": "4ff2b86ce35a7df72eed13fa4064d97c8982bba96541d97332cbc698cf8218f7",
         "snapshot_branch": "snapshots"
       }
     }
@@ -80559,6 +81975,114 @@
       }
     }
   },
+  "mistral/voxtral-small-2507": {
+    "provider": "mistral",
+    "model_id": "voxtral-small-2507",
+    "display_name": "voxtral-small-2507",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.09999999999999999,
+      "output_per_m_tokens": 0.3,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-15",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "91b25feba6e5410516f019bbb8afc03521360ee771493431aebe4cd2b7e17492",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "mistral/voxtral-small-latest": {
+    "provider": "mistral",
+    "model_id": "voxtral-small-latest",
+    "display_name": "voxtral-small-latest",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.09999999999999999,
+      "output_per_m_tokens": 0.3,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-15",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "53595454ad08422fb9fa795e1cfc57c357471b9b46148ff2e65e7db0ba3f13f9",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "mistral/zai-glm-5-2": {
     "provider": "mistral",
     "model_id": "zai-glm-5-2",
@@ -80663,6 +82187,114 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "241c81f9466902fdb6e007c426dfba240df1ec5c7e6514ab4e2c8961319e10d3",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "mistral/zai-glm-5-3-flash": {
+    "provider": "mistral",
+    "model_id": "zai-glm-5-3-flash",
+    "display_name": "zai-glm-5-3-flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.15,
+      "output_per_m_tokens": 0.5,
+      "cache_read_per_m_tokens": 0.03,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-02",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-02",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "9f06dad4a5cb69fdb19b2ab025eeaff0cf530acc63dd3e7dee171b8ba4529aeb",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "mistral/zai-glm-5-4": {
+    "provider": "mistral",
+    "model_id": "zai-glm-5-4",
+    "display_name": "zai-glm-5-4",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.4,
+      "output_per_m_tokens": 4.4,
+      "cache_read_per_m_tokens": 0.14,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-15",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-15",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "958513bb68ff671a781027a32f61b7d9732453606c022825fe291b1a3df7cccb",
         "snapshot_branch": "snapshots"
       }
     }
@@ -81797,6 +83429,384 @@
         "confidence": "medium",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "7e968c454d4b13658125a75849b99482e6731e25166ba85cc4c768c7df982851",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "morph/morph-dsv41flash": {
+    "provider": "morph",
+    "model_id": "morph-dsv41flash",
+    "display_name": "morph-dsv41flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.12,
+      "output_per_m_tokens": 0.7999999999999999,
+      "cache_read_per_m_tokens": 0.008,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "9064eaac3a6c7ecee6ddb210e66b57d8fbb5a2f80921650c1d903479d587fda6",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "morph/morph-dsv41flash-1017": {
+    "provider": "morph",
+    "model_id": "morph-dsv41flash-1017",
+    "display_name": "morph-dsv41flash-1017",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.12,
+      "output_per_m_tokens": 0.7999999999999999,
+      "cache_read_per_m_tokens": 0.008,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "e52b94b277f3f8433b5728a3cf43c785cd2f59ad8a56edfd414f563c5d4d5b70",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "morph/morph-dsv4flash": {
+    "provider": "morph",
+    "model_id": "morph-dsv4flash",
+    "display_name": "morph-dsv4flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.141953125,
+      "output_per_m_tokens": 0.399625,
+      "cache_read_per_m_tokens": 0.0359375,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "6eee0774ef534cf1c704533a396eac506fb65a8464541225fcec1930fbe29694",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "morph/morph-glm53-744b": {
+    "provider": "morph",
+    "model_id": "morph-glm53-744b",
+    "display_name": "morph-glm53-744b",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.19,
+      "output_per_m_tokens": 6.0,
+      "cache_read_per_m_tokens": 0.1955,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "626089e6d8c70c58d7b9cd7e89f761a6813c7c66791c8d8445bac57a4f16a533",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "morph/morph-glm53flash": {
+    "provider": "morph",
+    "model_id": "morph-glm53flash",
+    "display_name": "morph-glm53flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.19999999999999998,
+      "output_per_m_tokens": 0.7,
+      "cache_read_per_m_tokens": 0.04,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "61a8a6cd90f68f818785abf9e37192828fc2719ea01bcd1ed9b470c635bb9f06",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "morph/morph-kimik3": {
+    "provider": "morph",
+    "model_id": "morph-kimik3",
+    "display_name": "morph-kimik3",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 2.5,
+      "output_per_m_tokens": 14.0,
+      "cache_read_per_m_tokens": 0.29,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "cf5dff4cc904b9e955235203fc25a5355b22ffb69a3fb4e9e7d1a45f5b97f241",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "morph/morph-kimik3-fast": {
+    "provider": "morph",
+    "model_id": "morph-kimik3-fast",
+    "display_name": "morph-kimik3-fast",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 6.0,
+      "output_per_m_tokens": 22.5,
+      "cache_read_per_m_tokens": 0.6,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "82741525e18ff25acfc0cd927d56dfbbea4de7fbe320ba3070cc140221d61e95",
         "snapshot_branch": "snapshots"
       }
     }
@@ -88982,6 +90992,14 @@
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "3f523ccc9be7d00b8c05750b6de431cb22486449887c15a9bc07f5aa8e286aec",
         "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "269d9a575cbd669a4b452745825a4c83760f3093a1d20d91eb3fd024d4777325",
+        "snapshot_branch": "snapshots"
       }
     }
   },
@@ -89036,6 +91054,14 @@
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "84f0e4eaa991d688290513f24544da43a1ade7bf093872e25f056c260055271d",
         "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "502cb8a5d6dc26f3d84860bce6531d5b7ef7c89758c7e6dae63f7d6bca70fa0a",
+        "snapshot_branch": "snapshots"
       }
     }
   },
@@ -89089,6 +91115,122 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "d3661eb63f9a8f277127e1432372279b4218c3a35c23bbe34fb71c5d102fd700",
+        "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "6e8450c680fcf5bb6fe70775194ae8377a35e470c9e97c2b21902ab672fbdef1",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "oci/openai.gpt-oss-120b": {
+    "provider": "oci",
+    "model_id": "openai.gpt-oss-120b",
+    "display_name": "openai.gpt-oss-120b",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.15,
+      "output_per_m_tokens": 0.6,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-10-19",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "0155d1aa6aacf3ba2d87e153e67fc6dae36ade15c43cf3cfbd862b44a5b5bbfd",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "oci/openai.gpt-oss-20b": {
+    "provider": "oci",
+    "model_id": "openai.gpt-oss-20b",
+    "display_name": "openai.gpt-oss-20b",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.07,
+      "output_per_m_tokens": 0.3,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-10-19",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "0a4408dad71513241ef778fdc8142a6e201285782c6d83667bfe04bc574a2df6",
         "snapshot_branch": "snapshots"
       }
     }
@@ -89359,6 +91501,114 @@
         "confidence": "medium",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "5ceacfade2e45980bb5b6d0793e06e7d91b2c9b582a6b9b4b894b7402e33d119",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "oci/xai.grok-4.20-non-reasoning": {
+    "provider": "oci",
+    "model_id": "xai.grok-4.20-non-reasoning",
+    "display_name": "xai.grok-4.20-non-reasoning",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.25,
+      "output_per_m_tokens": 2.5,
+      "cache_read_per_m_tokens": 0.19999999999999998,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-10-26",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-26",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "a1dfe914530248930ff165d03d9e84e73007a35c9e55afd1ac4bbeb1b3b3b4eb",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "oci/xai.grok-4.20-reasoning": {
+    "provider": "oci",
+    "model_id": "xai.grok-4.20-reasoning",
+    "display_name": "xai.grok-4.20-reasoning",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.25,
+      "output_per_m_tokens": 2.5,
+      "cache_read_per_m_tokens": 0.19999999999999998,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-10-26",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-26",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "afae47b60f23a5a0614715ceda3d13ecfb6dc9535bb4ce85ca7608d2dcfa6b57",
         "snapshot_branch": "snapshots"
       }
     }
@@ -91252,7 +93502,7 @@
     "max_output_tokens": 0,
     "pricing": {
       "input_per_m_tokens": 5.0,
-      "output_per_m_tokens": null,
+      "output_per_m_tokens": 10.0,
       "cache_read_per_m_tokens": 1.25,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -91284,15 +93534,15 @@
       "successor": null
     },
     "source": "https://models.dev/openai/chatgpt-image-latest",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-11-16",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-16",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "732bd5f4ea2463f7683c263a778c20fafdc579f50892b354758b65bf120cd0ac",
+        "snapshot_sha256": "9818c1a5dd9f9c9a337accf2e6eb51611e69972c92da631cd4d14f8b05d129a6",
         "snapshot_branch": "snapshots"
       },
       "context": {
@@ -97435,9 +99685,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 4.0,
-      "output_per_m_tokens": 20.0,
-      "cache_read_per_m_tokens": 0.39999999999999997,
+      "input_per_m_tokens": 5.0,
+      "output_per_m_tokens": 30.0,
+      "cache_read_per_m_tokens": 0.5,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -97468,15 +99718,69 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-12-07",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
+        "verified_at": "2026-12-07",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "8724ada4fe227ae8923933d4e5d3b4d7dd6c24c688c7187f3f505944ed8954b6",
+        "snapshot_sha256": "14cb7e6e6fddd0d839f8a4d3bf8532422a42fc52c673f8d90e6507c15c144b2b",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-5.6-cyber": {
+    "provider": "openai",
+    "model_id": "gpt-5.6-cyber",
+    "display_name": "gpt-5.6-cyber",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 12.5,
+      "output_per_m_tokens": 75.0,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+openrouter",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://openrouter.ai/api/v1/models",
+        "verified_at": "2026-12-07",
+        "confidence": "medium",
+        "verified_by": "scraper-openrouter",
+        "snapshot_sha256": "5a5e4784c61864f1373378add95c5a851de9cc9e33fc597810acb63f92d6588e",
         "snapshot_branch": "snapshots"
       }
     }
@@ -97545,7 +99849,7 @@
     "pricing": {
       "input_per_m_tokens": 5.0,
       "output_per_m_tokens": 30.0,
-      "cache_read_per_m_tokens": 0.39999999999999997,
+      "cache_read_per_m_tokens": 0.5,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -97576,12 +99880,12 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev+openrouter",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-12-07",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
+        "verified_at": "2026-12-07",
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "950ee559ff701b0b5c7afe0ac7a9711630ac7521470450ab2ab0476ef5f84703",
@@ -97693,6 +99997,60 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "00f00c117e59a82d2351e43fd3c63dbee59bd698b74d661e2b56dfdbeda665cf",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-6-astra-healthcare": {
+    "provider": "openai",
+    "model_id": "gpt-6-astra-healthcare",
+    "display_name": "gpt-6-astra-healthcare",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 10.0,
+      "output_per_m_tokens": 50.0,
+      "cache_read_per_m_tokens": 1.0,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "1116ef9d14513238beb388a0e920422bbc7196360f477d5d2b9ebc1f3568149d",
         "snapshot_branch": "snapshots"
       }
     }
@@ -97855,6 +100213,384 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "169d2d9fc7d0f1c9f72215986bb479f51e58c445028559bd4e1b0f5a80974ff8",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-6.1-sol-healthcare": {
+    "provider": "openai",
+    "model_id": "gpt-6.1-sol-healthcare",
+    "display_name": "gpt-6.1-sol-healthcare",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 2.0,
+      "output_per_m_tokens": 10.0,
+      "cache_read_per_m_tokens": 0.09999999999999999,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "074a1c026076ec3967785140cde8cc8df494f07f9e76cdd192ab71bd5f30cbb8",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-6.1-terra": {
+    "provider": "openai",
+    "model_id": "gpt-6.1-terra",
+    "display_name": "gpt-6.1-terra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.0,
+      "output_per_m_tokens": 5.0,
+      "cache_read_per_m_tokens": 0.049999999999999996,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev+openrouter",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "a083b2b6ef582d5a3f6e527c5954470f5ed1159b093be176cf9c4f334382181c",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-6.2-astra": {
+    "provider": "openai",
+    "model_id": "gpt-6.2-astra",
+    "display_name": "gpt-6.2-astra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": 0.39999999999999997,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev+openrouter",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "50d6726d4702db49be3522eb58959cd82eb81095f4fd7a6517c8778b2d109ab3",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-6.2-astra-healthcare": {
+    "provider": "openai",
+    "model_id": "gpt-6.2-astra-healthcare",
+    "display_name": "gpt-6.2-astra-healthcare",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": 0.39999999999999997,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "44ac428b83ab9cc2620d601fe5a804c78ccedc4dfc3927a67629fbac3b69381b",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-6.2-sol": {
+    "provider": "openai",
+    "model_id": "gpt-6.2-sol",
+    "display_name": "gpt-6.2-sol",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 2.0,
+      "output_per_m_tokens": 10.0,
+      "cache_read_per_m_tokens": 0.09999999999999999,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev+openrouter",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "ab78c8975699e49f12d3682879ca9952b8eeb39257044e7c7247eb110b26b4ef",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-6.2-sol-healthcare": {
+    "provider": "openai",
+    "model_id": "gpt-6.2-sol-healthcare",
+    "display_name": "gpt-6.2-sol-healthcare",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 2.0,
+      "output_per_m_tokens": 10.0,
+      "cache_read_per_m_tokens": 0.09999999999999999,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-07",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-12-07",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "b559057b29b7492ae35b2406b517e8c8939037c60c9af9f7dc76073a4c87868d",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openai/gpt-6.3-astra": {
+    "provider": "openai",
+    "model_id": "gpt-6.3-astra",
+    "display_name": "gpt-6.3-astra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev+openrouter",
+    "updated_at": "2026-12-15",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://openrouter.ai/api/v1/models",
+        "verified_at": "2026-12-15",
+        "confidence": "medium",
+        "verified_by": "scraper-openrouter",
+        "snapshot_sha256": "6a3dff4d4ec5cddaa4346e240ba38e6055fad23e9caa4a6082d5729f43e3e719",
         "snapshot_branch": "snapshots"
       }
     }
@@ -98207,9 +100943,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 4.0,
-      "output_per_m_tokens": 20.0,
-      "cache_read_per_m_tokens": 0.39999999999999997,
+      "input_per_m_tokens": 5.0,
+      "output_per_m_tokens": 30.0,
+      "cache_read_per_m_tokens": 0.5,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -98240,15 +100976,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-10-05",
+    "updated_at": "2026-12-07",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-10-05",
+        "verified_at": "2026-12-07",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "0e9614fdb4cb1874b37806de3c60f0acd76de835b1c5389ed014ebb499e202df",
+        "snapshot_sha256": "dc91cec68aca4193e3d7af9a533de8bbbac5a9ff7faf9271edf614eb21f7648b",
         "snapshot_branch": "snapshots"
       }
     }
@@ -98477,8 +101213,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-16",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "ed3f1ec3378ae039ab11ae96bcd7123caad2a46ea315a5af6ae27e25e64ef0ce",
         "snapshot_branch": "snapshots"
@@ -101493,6 +104229,60 @@
       }
     }
   },
+  "openrouter/anthropic/claude-fable-5.2": {
+    "provider": "openrouter",
+    "model_id": "anthropic/claude-fable-5.2",
+    "display_name": "anthropic/claude-fable-5.2",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": 0.19999999999999998,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "a58383b9bfeca5bcb708efe622b86377a6f2bc3086597bb5bd2afc76f5a13fc2",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "openrouter/anthropic/claude-haiku-4.5": {
     "provider": "openrouter",
     "model_id": "anthropic/claude-haiku-4.5",
@@ -103518,6 +106308,14 @@
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "00f3b7cc5e40ca13f7bdef2464a9050529d8f6fa024d5bbc7d92fa2c8a9250ac",
         "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-12-07",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "169c8ed79452e25420bc2c69c907b0f1ad4bfff48d0ea382d31aab01998f2a49",
+        "snapshot_branch": "snapshots"
       }
     }
   },
@@ -103529,9 +106327,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.088606,
-      "output_per_m_tokens": 1.28,
-      "cache_read_per_m_tokens": null,
+      "input_per_m_tokens": 0.09,
+      "output_per_m_tokens": 0.18,
+      "cache_read_per_m_tokens": 0.018,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -103562,8 +106360,18 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-10-05",
-    "tier": "standard"
+    "updated_at": "2026-11-23",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-23",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "224933341b463e24cc084f78cb21f97203e629ea492b4d9f8648660c72afe1dc",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "openrouter/deepseek/deepseek-v4-flash-0731": {
     "provider": "openrouter",
@@ -103672,6 +106480,50 @@
         "snapshot_branch": "snapshots"
       }
     }
+  },
+  "openrouter/deepseek/deepseek-v4-pro": {
+    "provider": "openrouter",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "display_name": "deepseek/deepseek-v4-pro",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": null,
+      "output_per_m_tokens": 1.5,
+      "cache_read_per_m_tokens": 0.19999999999999998,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard"
   },
   "openrouter/deepseek/deepseek-v4-pro-0813": {
     "provider": "openrouter",
@@ -105053,6 +107905,60 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "7956d45d54bd1110cd23e6df573d2cd324a301c1afb70f178e4bd052325ad108",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openrouter/google/gemini-4-hydrogen": {
+    "provider": "openrouter",
+    "model_id": "google/gemini-4-hydrogen",
+    "display_name": "google/gemini-4-hydrogen",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.5,
+      "output_per_m_tokens": 7.5,
+      "cache_read_per_m_tokens": 0.075,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "e32fd87484a5ffb1d163d4037e83e64054508afc7a258d4e2c4810f95254c546",
         "snapshot_branch": "snapshots"
       }
     }
@@ -113088,6 +115994,114 @@
     "source": "auto:litellm+models_dev",
     "updated_at": "2026-10-05",
     "tier": "standard"
+  },
+  "openrouter/openai/gpt-6.2-astra": {
+    "provider": "openrouter",
+    "model_id": "openai/gpt-6.2-astra",
+    "display_name": "openai/gpt-6.2-astra",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 8.0,
+      "output_per_m_tokens": 40.0,
+      "cache_read_per_m_tokens": 0.39999999999999997,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "35b96a370f884acae1d056b58a6a5cad0e21d6ef3ed7774ff362e92e2c2345d5",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "openrouter/openai/gpt-6.2-sol": {
+    "provider": "openrouter",
+    "model_id": "openai/gpt-6.2-sol",
+    "display_name": "openai/gpt-6.2-sol",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 2.0,
+      "output_per_m_tokens": 10.0,
+      "cache_read_per_m_tokens": 0.09999999999999999,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "f1a1ca4c079dfa189fbbb9a1bc3348e05b13eff48ecb159e2f0bdee2e81e7975",
+        "snapshot_branch": "snapshots"
+      }
+    }
   },
   "openrouter/openai/gpt-audio": {
     "provider": "openrouter",
@@ -128847,10 +131861,64 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "c96cfdd980d6954cc5699b1690fea733cea75827709d35ba8dfadad3cc7a24a2",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "sambanova/DeepSeek-V3.2": {
+    "provider": "sambanova",
+    "model_id": "DeepSeek-V3.2",
+    "display_name": "DeepSeek-V3.2",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 3.0,
+      "output_per_m_tokens": 4.5,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-10-19",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "67c50010013d4c2948ae820d3410499bf3f149951a0c5374f468b830cbfe62fb",
         "snapshot_branch": "snapshots"
       }
     }
@@ -129225,8 +132293,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "887ccaace7114fe1a4fdc7470c1b83c4891e2eda24c82be5342592963a7d3fbf",
         "snapshot_branch": "snapshots"
@@ -129449,6 +132517,60 @@
       }
     }
   },
+  "sambanova/gemma-4-31B-it": {
+    "provider": "sambanova",
+    "model_id": "gemma-4-31B-it",
+    "display_name": "gemma-4-31B-it",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.38,
+      "output_per_m_tokens": 1.15,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-10-19",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "40812f1394ff4688351ba8d9dd91570552362254f713123a4a3ce535015ded8d",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "sambanova/gpt-oss-120b": {
     "provider": "sambanova",
     "model_id": "gpt-oss-120b",
@@ -129457,8 +132579,8 @@
     "context_window": 131072,
     "max_output_tokens": 131072,
     "pricing": {
-      "input_per_m_tokens": 3.0,
-      "output_per_m_tokens": 4.5,
+      "input_per_m_tokens": 0.22,
+      "output_per_m_tokens": 0.59,
       "cache_read_per_m_tokens": null,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
@@ -129490,14 +132612,78 @@
       "successor": null
     },
     "source": "https://cloud.sambanova.ai/plans/pricing",
-    "updated_at": "2026-02-28",
+    "updated_at": "2026-10-19",
     "tier": "standard",
     "sources": {
       "pricing": {
-        "url": "https://cloud.sambanova.ai/plans/pricing",
-        "verified_at": "2026-02-28",
-        "confidence": "low",
-        "verified_by": "import:v1"
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-10-19",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "84746a6baea809e862c7603e1beaaccee88cd9c0117bab0fd152a3388e72d945",
+        "snapshot_branch": "snapshots"
+      },
+      "context": {
+        "url": "https://models.dev/api.json",
+        "verified_at": "2026-10-19",
+        "confidence": "medium",
+        "verified_by": "scraper-models_dev",
+        "snapshot_sha256": "18e0320923163e854e46fe990286f77dad9d96d95a3b7fc2eee4590aa668a418",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "sarvam/glm5.3": {
+    "provider": "sarvam",
+    "model_id": "glm5.3",
+    "display_name": "glm5.3",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.340425532,
+      "output_per_m_tokens": 4.14893617,
+      "cache_read_per_m_tokens": 0.2127659574,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-30",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "542e58c343c706ea86bc45e11c6cdf2ad7a50fe3c7992861a03a648a1be720c7",
+        "snapshot_branch": "snapshots"
       }
     }
   },
@@ -145389,10 +148575,10 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-09-28",
+        "verified_at": "2026-11-30",
         "confidence": "medium",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "aab167d625cef2d1d26856ab9aca291d950d71776742003e242ad2a2baf7ab84",
+        "snapshot_sha256": "a3b16d74d3ded803dca959859213e1089d3434e71071fc39b29e3a7e340d390d",
         "snapshot_branch": "snapshots"
       }
     }
@@ -151971,9 +155157,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.25,
-      "output_per_m_tokens": 1.25,
-      "cache_read_per_m_tokens": null,
+      "input_per_m_tokens": 0.09999999999999999,
+      "output_per_m_tokens": 0.8899999999999999,
+      "cache_read_per_m_tokens": 0.035,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -152004,15 +155190,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
-        "confidence": "medium",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "2cc6cca1dbb2a68a61e6c8d6c3d99de244193d78ec84c50231dee2b7d0d32d1d",
+        "snapshot_sha256": "299f9e7137e3577b133691cb5f5dcccd5b32aadc424e25c6c3b1f3750f943510",
         "snapshot_branch": "snapshots"
       }
     }
@@ -152187,9 +155373,9 @@
     "context_window": 128000,
     "max_output_tokens": 128000,
     "pricing": {
-      "input_per_m_tokens": 0.55,
-      "output_per_m_tokens": 1.6500000000000001,
-      "cache_read_per_m_tokens": null,
+      "input_per_m_tokens": 0.5,
+      "output_per_m_tokens": 1.5,
+      "cache_read_per_m_tokens": 0.19999999999999998,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -152220,15 +155406,15 @@
       "successor": null
     },
     "source": "https://models.dev/wandb/deepseek-ai/DeepSeek-V3.1",
-    "updated_at": "2026-08-31",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-31",
-        "confidence": "medium",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "ac54facd388a0547195a51dbe63f60a535ed26c837f397067eaac5ec8026c1bd",
+        "snapshot_sha256": "4473423f9fd03693a7e445650c9ab1b474dd8131ab42f22b92277f79f21ca01f",
         "snapshot_branch": "snapshots"
       }
     }
@@ -152296,8 +155482,8 @@
     "max_output_tokens": 0,
     "pricing": {
       "input_per_m_tokens": 0.13,
-      "output_per_m_tokens": 0.28,
-      "cache_read_per_m_tokens": 0.07,
+      "output_per_m_tokens": 0.27,
+      "cache_read_per_m_tokens": 0.049999999999999996,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -152328,15 +155514,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-09-07",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-09-07",
+        "verified_at": "2026-11-09",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "67bfbbb2f2c4329cfb66e4ef7e7d657043641b45568a5b0be322ca83a316e360",
+        "snapshot_sha256": "1af0983ff09d598319b771b349ce7dfa08e71a7f0dec28fa04a21426449826fb",
         "snapshot_branch": "snapshots"
       }
     }
@@ -152457,9 +155643,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.19999999999999998,
-      "output_per_m_tokens": 0.65,
-      "cache_read_per_m_tokens": 0.03,
+      "input_per_m_tokens": 0.13,
+      "output_per_m_tokens": 0.59,
+      "cache_read_per_m_tokens": 0.002,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -152490,15 +155676,69 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-10-05",
+    "updated_at": "2026-12-07",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-10-05",
+        "verified_at": "2026-12-07",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "fa799e96a798137bc409f874aa1f4891d584f3b6b1b5e56b01fc1149c6ad60fb",
+        "snapshot_sha256": "27e9ce89a55713a534af093aab3242058c976757d7f1806e48998c227983d93d",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+    "provider": "wandb",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "display_name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.3,
+      "output_per_m_tokens": 1.2,
+      "cache_read_per_m_tokens": 0.006,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-23",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-23",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "5f1c471e388ebbbedf129b9a1fafc335efeac8a005e278f8ab0cea39a6cb5587",
         "snapshot_branch": "snapshots"
       }
     }
@@ -152565,9 +155805,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.09999999999999999,
+      "input_per_m_tokens": 0.06,
       "output_per_m_tokens": 0.15,
-      "cache_read_per_m_tokens": 0.049999999999999996,
+      "cache_read_per_m_tokens": 0.015,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -152598,15 +155838,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-09-21",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-09-21",
+        "verified_at": "2026-11-09",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "e742ef4179418f99ad552ba3dfdd21b185113247baede335be630098c1e824a8",
+        "snapshot_sha256": "0e462b7bbdb22c26f6a2a41feaefe08066c1a2bbb0e8fe7402d685707c34d364",
         "snapshot_branch": "snapshots"
       }
     }
@@ -153013,9 +156253,9 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.71,
-      "output_per_m_tokens": 3.5,
-      "cache_read_per_m_tokens": 0.15,
+      "input_per_m_tokens": 0.6,
+      "output_per_m_tokens": 3.0,
+      "cache_read_per_m_tokens": 0.12,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -153046,15 +156286,15 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-09-07",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-09-07",
+        "verified_at": "2026-11-09",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "abba09ea0ae4f2154870f5a2fe2c488b42689713dff615cffe3f3839b0342970",
+        "snapshot_sha256": "7e8ce9f1870657197ac288023cd710353ad7594fbbbc6049d323ddc1def68ff5",
         "snapshot_branch": "snapshots"
       }
     }
@@ -153163,6 +156403,60 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "fb9ae38e5f65557cfd5c823d74f9ddef9baebfab25f78b97a4d2c5af37a3f446",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "wandb/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B": {
+    "provider": "wandb",
+    "model_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+    "display_name": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.15,
+      "output_per_m_tokens": 0.47,
+      "cache_read_per_m_tokens": 0.02,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-23",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-23",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "646d6f6dd11c192343966972526e810e82a7d7455d7653dc177d8c16b7cfe86a",
         "snapshot_branch": "snapshots"
       }
     }
@@ -153291,6 +156585,60 @@
       }
     }
   },
+  "wandb/reflection/Beam-1.0-501B-A23B": {
+    "provider": "wandb",
+    "model_id": "reflection/Beam-1.0-501B-A23B",
+    "display_name": "reflection/Beam-1.0-501B-A23B",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.3,
+      "output_per_m_tokens": 1.0,
+      "cache_read_per_m_tokens": 0.04,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-16",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-16",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "b96bb6bb29469edbe35bb6fa8ec5814851e9d02a297e40713f8085a43542a8f6",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
   "wandb/zai-org/GLM-4.5": {
     "provider": "wandb",
     "model_id": "zai-org/GLM-4.5",
@@ -153353,7 +156701,7 @@
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.76,
+      "input_per_m_tokens": 0.62,
       "output_per_m_tokens": 2.42,
       "cache_read_per_m_tokens": 0.14,
       "cache_write_per_m_tokens": null,
@@ -153386,30 +156734,30 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-09-07",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-09-07",
+        "verified_at": "2026-11-09",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "96d3fed88bf281dd0c0ab45ca832bc2819317cc5f20ee6c2793fc3e224b94f00",
+        "snapshot_sha256": "1394247ca412a5706cd9de961bbf426d50473b5ac2de874cf81399cfc96c9760",
         "snapshot_branch": "snapshots"
       }
     }
   },
-  "wandb/zai-org/GLM-5.3-Flash": {
+  "wandb/zai-org/GLM-5.3": {
     "provider": "wandb",
-    "model_id": "zai-org/GLM-5.3-Flash",
-    "display_name": "zai-org/GLM-5.3-Flash",
+    "model_id": "zai-org/GLM-5.3",
+    "display_name": "zai-org/GLM-5.3",
     "mode": "chat",
     "context_window": 0,
     "max_output_tokens": 0,
     "pricing": {
-      "input_per_m_tokens": 0.15,
-      "output_per_m_tokens": 0.5,
-      "cache_read_per_m_tokens": 0.049999999999999996,
+      "input_per_m_tokens": 0.75,
+      "output_per_m_tokens": 3.0,
+      "cache_read_per_m_tokens": 0.19,
       "cache_write_per_m_tokens": null,
       "reasoning_per_m_tokens": null,
       "image_per_tile": null,
@@ -153440,15 +156788,69 @@
       "successor": null
     },
     "source": "auto:litellm+models_dev",
-    "updated_at": "2026-09-28",
+    "updated_at": "2026-11-09",
     "tier": "standard",
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-09-28",
+        "verified_at": "2026-11-09",
         "confidence": "high",
         "verified_by": "scraper-litellm",
-        "snapshot_sha256": "fe3f7d0f062176a5ac404d51f1b8da2f6bac0069aa5c3794b10712f96ee37782",
+        "snapshot_sha256": "01666dc48665ef96a63ad2786ddb721022d5386807fb1149bf6059a8239bfec2",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "wandb/zai-org/GLM-5.3-Flash": {
+    "provider": "wandb",
+    "model_id": "zai-org/GLM-5.3-Flash",
+    "display_name": "zai-org/GLM-5.3-Flash",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 0.12,
+      "output_per_m_tokens": 0.38,
+      "cache_read_per_m_tokens": 0.02,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "e3ba73f457092a864c83d3beb52e9cef4e4a607d22cfdb297157d8cb2c0a5cd7",
         "snapshot_branch": "snapshots"
       }
     }
@@ -157277,8 +160679,8 @@
     "sources": {
       "pricing": {
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-        "verified_at": "2026-08-07",
-        "confidence": "medium",
+        "verified_at": "2026-11-30",
+        "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "5a66b5f05ceda9ead33bdaa26e9af3b527495df5478ab13866e4940fc071f087",
         "snapshot_branch": "snapshots"
@@ -158089,6 +161491,104 @@
         "confidence": "high",
         "verified_by": "scraper-litellm",
         "snapshot_sha256": "f8c8fef44935e0880f7c4ad26223b7c2bf68da57e15cfc4227d542ca42402ce6",
+        "snapshot_branch": "snapshots"
+      }
+    }
+  },
+  "zai/glm-5.4": {
+    "provider": "zai",
+    "model_id": "glm-5.4",
+    "display_name": "glm-5.4",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.4,
+      "output_per_m_tokens": 4.4,
+      "cache_read_per_m_tokens": null,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-12-15",
+    "tier": "standard"
+  },
+  "zai/glm-5v-turbo": {
+    "provider": "zai",
+    "model_id": "glm-5v-turbo",
+    "display_name": "glm-5v-turbo",
+    "mode": "chat",
+    "context_window": 0,
+    "max_output_tokens": 0,
+    "pricing": {
+      "input_per_m_tokens": 1.2,
+      "output_per_m_tokens": 4.0,
+      "cache_read_per_m_tokens": 0.24,
+      "cache_write_per_m_tokens": null,
+      "reasoning_per_m_tokens": null,
+      "image_per_tile": null,
+      "audio_input_per_minute": null,
+      "audio_output_per_character": null,
+      "embedding_per_m_tokens": null,
+      "finetune_train_per_m_tokens": null,
+      "finetune_input_per_m_tokens": null,
+      "finetune_output_per_m_tokens": null
+    },
+    "capabilities": {
+      "vision": false,
+      "audio_input": false,
+      "audio_output": false,
+      "function_calling": false,
+      "parallel_tool_calls": false,
+      "json_mode": false,
+      "response_schema": false,
+      "prompt_caching": false,
+      "reasoning": false,
+      "streaming": false,
+      "finetuneable": false
+    },
+    "lifecycle": {
+      "status": "preview",
+      "deprecation_date": null,
+      "sunset_date": null,
+      "successor": null
+    },
+    "source": "auto:litellm+models_dev",
+    "updated_at": "2026-11-09",
+    "tier": "standard",
+    "sources": {
+      "pricing": {
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+        "verified_at": "2026-11-09",
+        "confidence": "high",
+        "verified_by": "scraper-litellm",
+        "snapshot_sha256": "66ba19bd1ad7c88e18906b1b2a4eb45164e734e62f2b45b819d7c4cb2815a3ad",
         "snapshot_branch": "snapshots"
       }
     }
